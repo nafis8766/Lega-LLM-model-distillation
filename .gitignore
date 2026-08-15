@@ -1,0 +1,56 @@
+# ==============================================================================
+# Git Ignore - Legal LLM Knowledge Distillation Repository
+# ==============================================================================
+
+# Bytecode, Cache and Logs
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.log
+
+# Heavy PyTorch Logits & Checkpoints (>100MB Hard Blocker)
+*.pt
+*.bin
+distillation_logits*.pt
+
+# GGUF Model Binaries (>100MB Hard Blocker)
+*.gguf
+gemma-2-2b-legal-*.gguf
+
+# Precomputed Dense Parquet Embeddings (>100MB Hard Blocker)
+*.parquet
+legal_embeddings*.parquet
+legal_embeddings_mobile.parquet
+
+# Pre-compiled Executables and Dynamic Libraries
+llama-bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# External Cloned Repositories
+llama.cpp/
+
+# LoRA Adapters & Merged Models (Uploaded to Hugging Face Hub)
+gemma-2-2b-distilled-*/
+gemma-2-2b-distilled-merged/
+
+# Uncompressed local data (compressed versions are tracked in data/*.gz)
+/legislation.json
+/distillation_data_seqkd_9b.jsonl
+/distillation_data_seqkd_9b_v2.jsonl
+
+# Operating System & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment Variables & Virtual Environments
+.env
+*.env
+.venv/
+env/
+venv/
