@@ -1,0 +1,30 @@
+{
+  "gguf": "D:\\Thesis\\Thesis_v_04_06\\gemma-2-2b-legal-q4.gguf",
+  "gguf_bytes": 1708583424,
+  "gguf_sha256": "4e6eae2900187a60c1f1cb4abfb028da9389345f26e374199dded31efd4d8c2e",
+  "started": "2026-12-09 12:20:35",
+  "server_cmd": [
+    "D:\\Thesis\\Thesis_v_04_06\\llama-bin\\llama-server.exe",
+    "-m",
+    "D:\\Thesis\\Thesis_v_04_06\\gemma-2-2b-legal-q4.gguf",
+    "-c",
+    "8192",
+    "-t",
+    "8",
+    "-np",
+    "1",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8089"
+  ],
+  "build": "b9119-ef93e98d0",
+  "n_ctx": 8192,
+  "threads": 8,
+  "seed": 42,
+  "max_new_tokens": 768,
+  "sampling": "greedy (temperature 0, top_k 1, repeat_penalty 1.0)",
+  "prompt": "rk.config.build_prompt in the Gemma chat template",
+  "contexts": "D:\\Thesis\\Thesis_v_05_15\\JCLLT_revision_runkit\\OUTPUT\\JCLLT_revision_outputs_2026-12-05\\outputs\\contexts",
+  "device": "CPU (this PC), not a phone"
+}

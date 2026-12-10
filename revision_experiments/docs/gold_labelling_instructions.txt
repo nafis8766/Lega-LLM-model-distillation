@@ -1,0 +1,60 @@
+GOLD-PASSAGE LABELLING (Human task 3, reviewer item R5)
+=======================================================
+
+What this is for
+----------------
+Reviewers asked us to measure retrieval on its own: for each test question,
+does the retriever find a passage that actually answers it? For the "old 50"
+test questions nobody has recorded which passage is the right one. Your labels
+provide that answer key.
+
+The file
+--------
+gold_sheet_old50.csv : 50 questions, 536 rows. Each row is ONE candidate
+passage for ONE question (about 9 to 12 passages per question). The passages
+come from three different retrievers, mixed and shuffled on purpose, so you
+cannot tell which retriever found which. Please do not try to work it out.
+
+Columns:
+  qid, question   - the test question (repeated on each of its rows)
+  cand_no         - candidate number within the question
+  chunk_id        - passage ID              -> DO NOT CHANGE
+  act_title, topic- which Act / section the passage comes from
+  passage         - the passage text
+  relevant        - YOU FILL THIS IN: 1 or 0
+  relevant_2      - optional, for a SECOND labeller (see below)
+  note            - optional, any comment
+
+What to do
+----------
+For every row, read the question and the passage, then put in "relevant":
+
+  1  = the passage states the answer, or a necessary part of the answer
+  0  = it does not (related topic or same Act is NOT enough)
+
+Rules:
+  * Fill EVERY row with 1 or 0. Do not leave blanks.
+  * A question can have several passages marked 1 (e.g. the answer is split
+    across two sections).
+  * If NO passage answers a question, mark all of its rows 0. That is a valid
+    answer: such questions are counted separately, not as errors.
+  * Judge each passage on its own text. Do not use outside legal knowledge to
+    fill gaps the passage leaves.
+  * Do NOT change, delete, add or re-sort rows, and do NOT edit chunk_id or qid.
+  * Use "note" for anything unclear (e.g. "answer only in a footnote").
+
+Optional: second labeller (strengthens the results)
+--------------------------------------------------
+A second person can fill "relevant_2" with the same 1/0 rules, WITHOUT looking
+at the "relevant" column (hide that column first). We then report the
+agreement between the two labellers (Cohen's kappa) to the reviewers.
+
+Saving (important)
+------------------
+In Excel: File > Save As > "CSV UTF-8 (Comma delimited) (*.csv)".
+Keep the same file name: gold_sheet_old50.csv
+Plain "CSV" breaks Bangla characters (they turn into ???).
+
+Then send the saved gold_sheet_old50.csv back.
+
+Time needed: about 2 to 4 hours.

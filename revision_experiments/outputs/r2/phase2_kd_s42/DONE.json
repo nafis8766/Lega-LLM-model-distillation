@@ -1,0 +1,17 @@
+{
+  "kind": "kd",
+  "seed": 42,
+  "steps": 1176,
+  "trainable_params": 41533440,
+  "last50_mean_loss": 0.0515734,
+  "last50_mean_ce": 0.12299379999999999,
+  "last50_mean_kl_orig": -0.055557600000000006,
+  "skipped_samples": 0,
+  "skipped_steps": 0,
+  "sec_per_step": 5.771524894237518,
+  "peak_gpu_gb_allocated": 10.283042430877686,
+  "peak_gpu_gb_reserved": 14.6328125,
+  "gpu_gb_total": 15.470458984375,
+  "finished": "2026-12-03 13:42:46",
+  "adapter": "outputs/r2/phase2_kd_s42/adapter"
+}

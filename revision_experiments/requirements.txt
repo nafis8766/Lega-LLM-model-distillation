@@ -1,0 +1,20 @@
+# Install PyTorch with CUDA FIRST (README, Setup step 3), then:
+#   pip install -r requirements.txt
+# The original training (May 2026) used PEFT 0.18.1 and a transformers 5.x release.
+# If you still have that Python environment, you can use it as it is.
+transformers>=4.46,<6
+peft>=0.18.1,<1
+bitsandbytes>=0.45
+accelerate>=1.0
+safetensors>=0.4
+sentence-transformers>=3.0
+rank-bm25==0.2.2
+pandas>=2.0
+pyarrow>=14
+numpy>=1.24
+scipy>=1.10
+rouge-score==0.1.2
+bert-score==0.3.13
+nltk>=3.8
+matplotlib>=3.7
+requests>=2.31

@@ -1,0 +1,1085 @@
+﻿act_index,act_title,title_lang,n_chunks,n_usable_chunks,max_frac,n_seen_chunks,title_in_context,title_in_qa,amendment_or_finance,seen_in_training,eligible,excluded_because
+0,"The Service Tenants (Protection) Act, 1952 (East Bengal Act)",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1,"The Essential Articles (Price Control and Anti-Hoarding) Act, 1953 (East Bengal Act)",en,16,0,1.0,16,True,False,False,True,False,title_in_training_context;text_in_training_context
+2,"THE CHITTAGONG HILL-TRACTS MOTOR VEHICLES REGULATION, 1957",en,2,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+3,"THE CHITTAGONG HILL-TRACTS (INDUSTRIAL LAWS) REGULATION, 1956",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+4,"The Armed Forces Nursing Service Act, 1952",en,9,0,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+5,"The Control of Essential Commodities Act, 1956 (East Pakistan Act)",en,17,0,1.0,16,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+6,"THE CHITTAGONG HILL-TRACTS (LAND ACQUISITION) REGULATION, 1958",en,5,0,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+7,"THE CHITTAGONG HILL TRACTS PETROLEUM REGULATION, 1957",en,1,0,0.5,1,False,False,False,True,False,text_in_training_context
+8,"The Prevention of Transfer of Property and Removal of Documents and Records Act, 1952 (East Bengal Act)",en,7,0,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+9,"The Law of Evidence Amendment Act, 1956 (East Pakistan Act)",en,2,0,1.0,2,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+10,"The Commissions of Inquiry Act, 1956",en,9,0,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+11,"THE CHITTAGONG-HILL TRACTS (LAWS) REGULATION, 1952",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+12,"THE CHITTAGONG HILL-TRACTS (TARIFF AND CUSTOMS) REGULATION, 1952",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+13,"The Passport (Offences) Act, 1952",en,3,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+14,"The Cotton Ginning and Pressing Act, 1957 (East Pakistan Act)",en,11,0,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+15,"THE CHITTAGONG HILL-TRACTS (LABOUR LAWS) REGULATION, 1954",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+16,"The Finance Act, 1957 (East Pakistan Act)",en,4,0,1.0,3,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+17,"The Undesirable Advertisements Control Act, 1952 (East Bengal Act)",en,8,0,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+18,"The Control of Disorderly and Dangerous Persons (Goondas) Act, 1954 (East Bengal Act)",en,28,3,1.0,24,True,False,False,True,False,title_in_training_context;text_in_training_context
+19,"The Town Improvement Act, 1953 (East Bengal Act)",en,153,6,1.0,145,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+20,"The Control of Entry Act, 1952",en,4,1,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+21,"The Civil Defence Act, 1952",en,13,0,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+22,"The Dangerous Cargoes Act, 1953",en,12,0,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+23,"The Diplomatic Immunities (Commonwealth Countries Representatives) Act, 1957",en,7,0,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+24,"The Junior Cadet Corps Act, 1953",en,12,0,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+25,"The United Nations (Declaration of Death of Missing Persons) Act, 1956",en,4,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+26,"THE CHITTAGONG HILL-TRACTS CINEMATOGRAPH REGULATION, 1954",en,1,0,0.2,0,False,False,False,False,True,
+27,"The Taxation Tribunal (Undisclosed Wealth) Act, 1953",en,14,0,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+28,"THE CHITTAGONG HILL-TRACTS (PREVENTION OF CORRUPTION) REGULATION, 1953",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+29,"THE CHITTAGONG HILL-TRACTS CRIMINAL LAW (INDUSTRIAL AREAS) REGULATION, 1955",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+30,"The Cotton Act, 1957",en,15,0,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+31,"The Essential Services (Maintenance) Act, 1952",en,8,0,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+32,"The Air Force Act, 1953",en,217,2,1.0,208,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+33,"The Building Construction Act, 1952 (East Bengal Act)",en,28,0,1.0,27,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+34,"The Embankment and Drainage Act, 1952 (East Bengal Act)",en,75,3,1.0,69,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+35,"The Animals Slaughter (Restriction) and Meat Control Act, 1957 (East Pakistan Act)",en,11,1,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+36,"The Citizenship Act, 1951",en,23,0,1.0,23,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+37,"The Essential Commodities Act, 1957",en,14,0,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+38,"The Army Act, 1952",en,177,1,1.0,170,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+39,"কুমিল্লা বিশ্ববিদ্যালয় আইন, ২০০৬",bn,87,19,1.0,51,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+40,"রাসায়নিক অস্ত্র (নিষিদ্ধকরণ) আইন, ২০০৬",bn,63,21,1.0,30,True,False,False,True,False,title_in_training_context;text_in_training_context
+41,"বেসরকারী নিরাপত্তা সেবা আইন, ২০০৬",bn,32,3,1.0,18,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+42,"জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয় আইন, ২০০৬",bn,83,17,1.0,47,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+43,"তথ্য ও যোগাযোগ প্রযুক্তি আইন, ২০০৬",bn,113,26,1.0,63,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+44,"গ্রাম আদালত আইন, ২০০৬",bn,32,11,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+45,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০৬",bn,3,1,0.47619047619047616,0,False,False,False,False,True,
+46,"অর্থ আইন, ২০০৬",bn,47,12,1.0,28,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+47,"কেবল টেলিভিশন নেটওয়ার্ক পরিচালনা আইন, ২০০৬",bn,41,2,1.0,36,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+48,"মাইক্রোক্রেডিট রেগুলেটরী অথরিটি আইন, ২০০৬",bn,60,8,1.0,43,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+49,"সার ব্যবস্থাপনা আইন, ২০০৬",bn,45,9,1.0,25,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+50,"পাবলিক প্রকিউরমেন্ট আইন, ২০০৬",bn,103,9,1.0,72,True,False,False,True,False,title_in_training_context;text_in_training_context
+51,"চট্টগ্রাম ভেটেরিনারি ও এনিম্যাল সাইন্সেস বিশ্ববিদ্যালয় আইন, ২০০৬",bn,89,24,1.0,34,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+52,"বাংলাদেশ এ্যাক্রেডিটেশন আইন, ২০০৬",bn,52,14,1.0,23,True,False,False,True,False,title_in_training_context;text_in_training_context
+53,"বাংলাদেশ শ্রমিক কল্যাণ ফাউন্ডেশন আইন, ২০০৬",bn,30,7,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+54,"The Housing and Building Research Institute Ordinance, 1977",en,23,0,1.0,23,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+55,"The Financial Institutions Laws Amendment Ordinance, 1977",en,3,0,1.0,2,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+56,"The Regulation of Salary of Employees Laws Repeal Ordinance, 1977",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+57,"The Minimum Wages (Fixation) (Repeal) Ordinance, 1977",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+58,"The Vested and Non-Resident Property (Administration) (Repeal) Ordinance, 1976",en,1,0,0.0,0,False,False,False,False,True,
+59,"The Appropriation (Railways) Ordinance, 1977",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+60,"The Appropriation (Supplementary) Ordinance, 1977",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+61,"The Finance Ordinance, 1977",en,29,0,1.0,26,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+62,"The Government of Bangladesh (Services Screening) (Repeal) Ordinance, 1977",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+63,"The Appropriation (Railways Supplementary) Ordinance, 1977",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+64,"The Police Officers (Special Provisions) Ordinance, 1976",en,9,0,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+65,"The Appropriation Ordinance, 1977",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+66,"The Bangabandhu National Agriculture Award Fund Ordinance, 1976",en,9,0,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+67,"The Inland Shipping Ordinance, 1976",en,109,2,1.0,97,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+68,"The Stamp Act, 1899",en,82,1,1.0,78,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+69,"The Post Office Act, 1898",en,82,1,1.0,81,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+70,"The Code of Criminal Procedure, 1898",en,501,4,1.0,475,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+71,"The Irrigation Act, 1876",en,122,4,1.0,113,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+72,"The Specific Relief Act, 1877",en,81,6,1.0,66,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+73,"The Touts Act, 1879",en,6,0,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+74,"The Negotiable Instruments Act, 1881",en,178,37,1.0,117,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+75,"The Treasure-Trove Act, 1878",en,26,6,1.0,16,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+76,"The Survey Act, 1875",en,83,41,1.0,38,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+77,"The Arms Act, 1878",en,33,7,1.0,18,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+78,"The Law Reports Act, 1875",en,4,0,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+79,"The Married Women's Property Act, 1874",en,10,3,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+80,"The Vaccination Act, 1880",en,44,28,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+81,"The Special Marriage Act, 1872",en,26,10,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+82,"The Kazis Act, 1880",en,6,4,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+83,"The Court of Wards Act, 1879",en,83,37,1.0,38,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+84,"The Christian Marriage Act, 1872",en,92,50,1.0,30,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+85,"The Contract Act, 1872",en,218,85,1.0,116,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+86,"The Government Savings Banks Act, 1873",en,16,0,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+87,"The Majority Act, 1875",en,4,1,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+88,"The Trusts Act, 1882",en,116,40,1.0,59,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+89,"THE CHITTAGONG HILL-TRACTS FRONTIER POLICE REGULATION, 1881",en,15,5,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+90,"The Municipal Taxation Act, 1881",en,8,3,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+91,"The Foreign Recruiting Act, 1874",en,7,1,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+92,"The Oaths Act, 1873",en,17,8,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+93,"The Religious Societies Act, 1880",en,9,3,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+94,"The Obstructions in Fairways Act, 1881",en,12,6,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+95,"The Church of Scotland Kirk Sessions Act, 1899",en,3,2,0.6545454545454545,1,False,False,False,True,False,text_in_training_context
+96,"The Chittagong Hill-tracts Regulation, 1900",en,20,9,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+97,"The Works of Defence Act, 1903",en,57,16,1.0,32,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+98,"The Public Parks Act, 1904",en,9,2,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+99,"The Smoke-Nuisances Act, 1905",en,12,7,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+100,"The Government Buildings Act, 1899",en,4,2,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+101,"The Foreign Marriage Act, 1903",en,2,0,1.0,1,False,False,False,True,False,text_in_training_context
+102,"The Code of Civil Procedure, 1908",en,136,33,1.0,85,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+103,"The Prisoners Act, 1900",en,26,9,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+104,"The Tolls (Army and Air-Force)Act, 1901",en,5,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+105,"The Chittagong Development Authority (Land Acquisition Validation) Ordinance, 1963 (East Pakistan Ordinance)",en,4,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+106,"The Industrial Development Corporation Ordinance, 1962",en,25,5,1.0,16,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+107,"The Cantonments Rent Restriction Act, 1963",en,31,17,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+108,"The Voluntary Social Welfare Agencies (Registration and Control) Ordinance, 1961",en,19,3,1.0,15,True,False,False,True,False,title_in_training_context;text_in_training_context
+109,"The Agricultural University Ordinance, 1961 (East Pakistan Ordinance)",en,39,10,1.0,19,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+110,"The Intermediate and Secondary Education Ordinance, 1961 (East Pakistan Ordinance)",en,40,15,1.0,20,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+111,"The Society for the Prevention of Cruelty to Animals Ordinance, 1962 (East Pakistan Ordinance)",en,9,8,0.33858267716535434,0,False,False,False,False,True,
+112,"The Services (Temporary Powers) Ordinance, 1963 (East Pakistan Ordinance)",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+113,"The Prevention of Interference with Aids to Navigation Ordinance, 1962 (East Pakistan Ordinance)",en,3,3,0.15789473684210525,0,False,False,False,False,True,
+114,"The Indecent Advertisements Prohibition Act, 1963",en,12,1,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+115,"The Engineering and Technological University Ordinance, 1961 (East Pakistan Ordinance)",en,39,12,1.0,19,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+116,"The Domestic Servants' Registration Ordinance, 1961 (East Pakistan Ordinance)",en,5,3,0.6461538461538462,1,False,False,False,True,False,text_in_training_context
+117,"The Diplomatic Immunities (Conferences with Commonwealth Countries) Act, 1963",en,5,0,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+118,"The Allopathic System (Prevention of Misuse) Ordinance, 1962",en,11,1,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+119,"The Land Dues (Rounding off to Decimal Coins) Ordinance, 1961 (East Pakistan Ordinance)",en,2,2,0.08737864077669903,0,False,False,False,False,True,
+120,"The Waqfs Ordinance, 1962 (East Pakistan Ordinance)",en,99,45,1.0,40,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+121,"The Port Authorities Lands and Buildings (Recovery of Possession) Ordinance, 1962",en,12,2,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+122,"The Agricultural Pests Ordinance, 1962 (East Pakistan Ordinance)",en,11,6,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+123,"The Registration of Private Schools Ordinance, 1962 (East Pakistan Ordinance)",en,11,1,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+124,"The Industrial Statistics Act, 1942",en,10,4,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+125,"The Criminal Law Amendment Ordinance, 1944",en,14,2,1.0,10,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+126,"The Criminal Law (Amendment) Act, 1948 (East Bengal Act)",en,19,2,1.0,17,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+127,"The Non-Agricultural Tenancy Act, 1949 (East Bengal Act)",en,31,11,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+128,"The Acquisition of Waste Land Act, 1950 (East Bengal Act)",en,25,12,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+129,"THE CHITTAGONG HILL-TRACTS LAWS (No. V) REGULATION, 1942",en,2,1,0.17647058823529413,0,False,False,False,False,True,
+130,"The Hindu Marriage Disabilities Removal Act, 1946",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+131,"The Protective Duties Act, 1950",en,3,0,0.5797101449275363,1,False,False,False,True,False,text_in_training_context
+132,"The Territorial Force Act, 1950",en,16,6,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+133,"The Imports and Exports (Control) Act, 1950",en,9,2,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+134,"The Protection of Ports (Special Measures) Act, 1948",en,9,2,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+135,"The Post Office National Savings Certificates Ordinance, 1944",en,7,1,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+136,"The Foreign Exchange Regulation Act, 1947",en,44,8,1.0,32,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+137,"The Criminal Law (Industrial Areas) Amendment Act, 1942 (Bengal Act)",en,2,2,0.2033898305084746,0,False,False,True,False,False,amendment_or_finance_act
+138,"The Hindu Women's Rights to Property (Extension to Agricultural Land) Act, 1943 (Assam Act)",en,2,1,0.1956521739130435,0,False,False,False,False,True,
+139,"The Military Stores (Unlawful Possession) Ordinance, 1943",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+140,"The Excises and Salt Act, 1944",en,67,27,1.0,26,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+141,"The Enemy Agents Ordinance, 1943",en,18,8,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+142,"The Collective Fines Ordinance, 1942",en,4,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+143,"The Armed Forces (Recruitment and Conditions of Service) Act, 1948",en,3,0,0.4507042253521127,0,False,False,False,False,True,
+144,"THE CHITTAGONG HILL-TRACTS LAWS (No. IV) REGULATION, 1943",en,2,1,0.17647058823529413,0,False,False,False,False,True,
+145,"The Oilseeds Committee Act, 1946",en,13,6,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+146,"The Navy (Extension of Service) Act, 1950",en,1,1,0.09333333333333334,0,False,False,False,False,True,
+147,"The Riot And Civil Commotion Risks Insurance Ordinance, 1947",en,15,5,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+148,"The Army and Air Force Reserves Act, 1950",en,6,1,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+149,"The Development of Industries (Government Control) Act, 1949",en,5,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+150,"THE MYMENSINGH PARTIALLY EXCLUDED AREAS TENANCY REGULATION, 1942",en,3,2,0.0380952380952381,0,False,False,False,False,True,
+151,"The Standard Time (Interpretation of References) Ordinance, 1943",en,2,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+152,"The Coconut Committee Act, 1944",en,11,3,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+153,"The Prevention of Corruption Act, 1947",en,7,1,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+154,"The State Acquisition and Tenancy Act, 1950 (East Bengal Act)",en,274,110,1.0,129,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+155,"The Foreigners Act, 1946",en,15,6,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+156,"The Orphanages and Widows' Homes Act, 1944 (Bengal Act)",en,9,3,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+157,"The Taxation on Income (Investigation Commission) Act, 1947",en,9,2,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+158,"The Armed Forces (Special Powers) Extension Ordinance, 1942",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+159,"THE PARTIALLY EXCLUDED AREAS LAWS REGULATION, 1950",en,2,0,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+160,"The Cantonments (Requisitioning of Immoveable Property) Ordinance, 1948",en,8,1,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+161,"THE CHITTAGONG HILL-TRACTS LAWS (No. IV) REGULATION, 1942",en,3,1,0.33962264150943394,0,False,False,False,False,True,
+162,"The Armed Forces (Special Powers) Ordinance, 1942",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+163,"THE CHITTAGONG HILL-TRACTS LAWS (No. III) REGULATION, 1943",en,2,0,0.17647058823529413,0,False,False,False,False,True,
+164,"The Excises and Salt Act and the Finance Act (Chittagong Hill-tracts) Regulation, 1944",en,4,3,0.24242424242424243,0,False,False,True,False,False,amendment_or_finance_act
+165,"THE CHITTAGONG HILL-TRACT LAWS REGULATIONS, 1943",en,2,0,0.2,0,False,False,False,False,True,
+166,"The United Nations (Privileges and Immunities) Act, 1948",en,4,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+167,"THE CHITTAGONG HILL-TRACTS LAWS REGULATION, 1946",en,5,0,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+168,"The Business Profits Tax Act, 1947",en,36,8,1.0,23,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+169,"The Reciprocity Act, 1943",en,5,1,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+170,"The Hindu Married Women's Right to Separate Residence and Maintenance Act, 1946",en,3,2,0.5737704918032787,1,False,False,False,True,False,text_in_training_context
+171,"THE CHITTAGONG HILL-TRACTS LAWS (No. II) REGULATION, 1944",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+172,"The National Guard Act, 1950",en,11,3,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+173,"The Armed Forces (Emergency Duties) Act, 1947",en,2,1,0.46153846153846156,0,False,False,False,False,True,
+174,"The Diplomatic and Consular Officers (Oaths and Fees) Act, 1948",en,8,4,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+175,"The Income-tax and Excess Profits Tax (Emergency) Ordinance, 1942",en,7,3,1.0,1,False,False,False,True,False,text_in_training_context
+176,"The War Injuries (Compensation Insurance) Act, 1943",en,27,11,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+177,"THE CHITTAGONG HILL-TRACTS SARAIS REGULATION, 1951",en,2,0,0.36363636363636365,0,False,False,False,False,True,
+178,"THE EXCLUDED AND PARTIALLY EXCLUDED AREAS LAWS REGULATION, 1950",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+179,"The Essential Personnel (Registration) Ordinance, 1948",en,4,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+180,"The Protection and Conservation of Fish Act, 1950 (East Bengal Act)",en,9,2,0.4523809523809524,0,False,False,False,False,True,
+181,"The United Nations (Security Council) Act, 1948",en,2,1,0.26666666666666666,0,False,False,False,False,True,
+182,"মাওলানা ভাসানী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,0.993421052631579,33,True,False,False,True,False,title_in_training_context;text_in_training_context
+183,"বরিশাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,1.0,32,False,False,False,True,False,text_in_training_context
+184,"হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,87,24,1.0,34,True,False,False,True,False,title_in_training_context;text_in_training_context
+185,"বাংলাদেশ শিল্পী কল্যাণ ট্রাস্ট আইন, ২০০১",bn,17,7,0.5714285714285714,3,False,False,False,True,False,text_in_training_context
+186,"রাঙ্গামাটি বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,1.0,32,True,False,False,True,False,title_in_training_context;text_in_training_context
+187,"নোয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,1.0,32,True,False,False,True,False,title_in_training_context;text_in_training_context
+188,"পটুয়াখালী বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,87,24,1.0,32,True,False,False,True,False,title_in_training_context;text_in_training_context
+189,"রংপুর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,1.0,33,True,False,False,True,False,title_in_training_context;text_in_training_context
+190,"নির্দিষ্টকরণ আইন, ২০০১",bn,3,1,0.46153846153846156,0,False,False,False,False,True,
+191,"যশোর বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,1.0,31,True,False,False,True,False,title_in_training_context;text_in_training_context
+192,"পাবনা বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,82,21,1.0,31,True,False,False,True,False,title_in_training_context;text_in_training_context
+193,"আইন, ২০০১",bn,84,22,1.0,33,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+194,"বগুড়া বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০১",bn,84,22,1.0,32,False,False,False,True,False,text_in_training_context
+195,"বাংলাদেশ ট্রেড এন্ড ট্যারিফ কমিশন (সংশোধন) আইন, ২০২৪",bn,4,2,0.125,0,False,False,True,False,False,amendment_or_finance_act
+196,"অর্থ আইন, ২০২৪",bn,144,94,1.0,7,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+197,"স্থানীয় সরকার (ইউনিয়ন পরিষদ) (সংশোধন) আইন, ২০২৪",bn,14,11,1.0,2,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+198,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০২৪",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+199,"গ্রাম আদালত (সংশোধন) আইন, ২০২৪",bn,12,4,1.0,2,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+200,"আইন-শৃঙ্খলা বিঘ্নকারী অপরাধ (দ্রুত বিচার) (সংশোধন) আইন, ২০২৪",bn,2,1,0.08,0,False,False,True,False,False,amendment_or_finance_act
+201,"নির্দিষ্টকরণ আইন, ২০২৪",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+202,"পরিশোধ ও নিষ্পত্তি ব্যবস্থা আইন, ২০২৪",bn,66,42,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+203,"জাতীয় প্রাথমিক শিক্ষা একাডেমি আইন, ২০২৪",bn,24,6,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+204,"অফশোর ব্যাংকিং আইন, ২০২৪",bn,36,22,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+205,"The Hindu Inheritance (Removal of Disabilities) Act, 1928",en,3,1,0.4583333333333333,0,False,False,False,False,True,
+206,"The Mussalman Wakf Validating Act, 1930",en,2,1,0.018518518518518517,0,False,False,False,False,True,
+207,"The Foreign Relations Act, 1932",en,3,2,0.3181818181818182,0,False,False,False,False,True,
+208,"The Sale of Goods Act, 1930",en,66,33,1.0,30,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+209,"The Smuggling of Arms Act, 1934",en,11,2,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+210,"The State Aid to Industries Act, 1931",en,32,14,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+211,"The Hindu Gains of Learning Act, 1930",en,4,2,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+212,"The Borstal Schools Act, 1928",en,14,9,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+213,"The Motor Vehicles Tax Act, 1932",en,14,5,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+214,"The Lac Cess Act, 1930",en,4,1,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+215,"The Parsi Marriage and Divorce Act, 1936",en,50,21,1.0,23,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+216,"The Succession Act, 1925",en,402,220,1.0,155,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+217,"The Wireless Telegraphy Act, 1933",en,10,2,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+218,"The Geneva Convention Implementing Act, 1936",en,5,1,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+219,"The Partnership Act, 1932",en,78,35,1.0,37,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+220,"The Sugar-Cane Act, 1934",en,7,2,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+221,"The Development Act, 1935",en,44,14,1.0,29,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+222,"The Naturalization Act, 1926",en,9,2,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+223,"The Money-Lenders Act, 1933",en,8,2,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+224,"The Legal Practitioners (Fees) Act, 1926",en,5,4,0.6966292134831461,1,False,False,False,True,False,text_in_training_context
+225,"The Places of Public Amusement Act, 1933",en,11,3,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+226,"The Cotton Industry (Statistics) Act, 1926",en,9,1,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+227,"The Provisional Collection of Taxes Act, 1931",en,5,1,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+228,"The Vehicles Act, 1927",en,16,8,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+229,"The Hindu Law of Inheritance (Amendment) Act, 1929",en,3,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+230,"The Carriage By Air Act, 1934",en,5,1,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+231,"The Forest Act, 1927",en,99,42,1.0,39,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+232,"The Agricultural Debtors Act, 1935",en,79,27,1.0,43,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+233,"The Finance Ordinance, 1983",en,13,4,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+234,"The Bangladesh Irrigation Water Rate Ordinance, 1983",en,13,4,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+235,"The Primary Education (Repeal) Ordinance, 1983",en,1,0,0.0,0,False,False,False,False,True,
+236,"The Bangladesh Unani and Ayurvedic Practitioners Ordinance, 1983",en,44,14,1.0,23,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+237,"The Appropriation (Railways) Act, 1973",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+238,"The Finance Act, 1973",en,30,6,1.0,19,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+239,"The Bangladesh Girl Guides Association Act, 1973",en,7,5,0.6097560975609756,1,False,False,False,True,False,text_in_training_context
+240,"The Bangladesh Laws (Revision And Declaration) Act, 1973",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+241,"The International Crimes (Tribunals) Act, 1973",en,41,3,1.0,25,True,False,False,True,False,title_in_training_context;text_in_training_context
+242,"The Printing Presses and Publications (Declaration and Registration) Act, 1973",en,42,10,1.0,31,True,False,False,True,False,title_in_training_context;text_in_training_context
+243,"The Appropriation Act, 1973",en,3,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+244,"The Bangladesh Fisheries Development Corporation Act, 1973",en,26,5,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+245,"The Rajshahi University Act, 1973",en,67,6,1.0,55,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+246,"বাংলাদেশ ওশানোগ্রাফিক রিসার্চ ইনস্টিটিউট আইন, ২০১৫",bn,24,7,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+247,"মেট্রোরেল আইন, ২০১৫",bn,57,23,1.0,22,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+248,"খুলনা কৃষি বিশ্ববিদ্যালয় আইন, ২০১৫",bn,81,31,1.0,22,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+249,"বাংলাদেশ জ্বালানি ও বিদ্যুৎ গবেষণা কাউন্সিল আইন, ২০১৫",bn,33,14,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+250,"পারমাণবিক বিদ্যুৎ কেন্দ্র আইন, ২০১৫",bn,41,18,1.0,12,True,False,False,True,False,title_in_training_context;text_in_training_context
+251,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১৫",bn,3,1,0.7073170731707317,1,False,False,False,True,False,text_in_training_context
+252,"যুব সংগঠন (নিবন্ধন এবং পরিচালনা) আইন, ২০১৫",bn,25,14,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+253,"বাংলাদেশ সরকারি-বেসরকারি অংশীদারিত্ব আইন, ২০১৫",bn,58,32,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+254,"অর্থ আইন, ২০১৫",bn,80,41,1.0,22,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+255,"নির্দিষ্টকরণ আইন, ২০১৫",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+256,"ফাইনান্সিয়াল রিপোর্টিং আইন, ২০১৫",bn,90,49,1.0,25,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+257,"ইন্টারন্যাশনাল ফিনান্স কর্পোরেশন আইন, ২০১৫",bn,7,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+258,"উন্নয়ন সারচার্জ ও লেভী (আরোপ ও আদায়) আইন, ২০১৫",bn,6,2,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+259,"রপ্তানি উন্নয়ন ব্যুরো আইন, ২০১৫",bn,29,16,0.6052631578947368,2,False,False,False,True,False,text_in_training_context
+260,"ফরমালিন নিয়ন্ত্রণ আইন, ২০১৫",bn,44,22,1.0,16,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+261,"গণকর্মচারী (বিদেশি নাগরিকের সহিত বিবাহ) আইন, ২০১৫",bn,4,2,0.043478260869565216,0,False,False,False,False,True,
+262,"সরকারি যানবাহন (ব্যবহার নিয়ন্ত্রণ) আইন, ২০১৫",bn,6,2,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+263,"কারাগারে আটক সাজাপ্রাপ্ত নারীদের বিশেষ সুবিধা আইন, ২০০৬",bn,18,15,0.35294117647058826,0,False,False,False,False,True,
+264,"সিলেট কৃষি বিশ্ববিদ্যালয় আইন, ২০০৬",bn,91,36,1.0,26,True,False,False,True,False,title_in_training_context;text_in_training_context
+265,"রংপুর কারমাইকেল বিশ্ববিদ্যালয় আইন, ২০০৬",bn,85,18,1.0,46,False,False,False,True,False,text_in_training_context
+266,"এশিয়ান ইউনিভার্সিটি ফর উইমেন আইন, ২০০৬",bn,6,2,0.4666666666666667,0,False,False,False,False,True,
+267,"বাংলাদেশ শ্রম আইন, ২০০৬",bn,575,408,1.0,40,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+268,"বরিশাল বিশ্ববিদ্যালয় আইন, ২০০৬",bn,87,20,1.0,42,True,False,False,True,False,title_in_training_context;text_in_training_context
+269,"The Public Accountant's Default Act, 1850",en,5,3,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+270,"THE REVENUE COMMISSIONERS REGULATION, 1829",en,1,0,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+271,"The Hindu Widow's Re-marriage Act, 1856",en,7,2,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+272,"The Police Act, 1861",en,55,14,1.0,33,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+273,"The Fatal Accidents Act, 1855",en,4,2,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+274,"THE ALLUVION AND DILUVION REGULATION, 1825",en,10,8,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+275,"The Sarais Act, 1867",en,20,4,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+276,"The Alluvion (Amendment) Act, 1868",en,7,4,1.0,3,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+277,"The Bills of Lading Act, 1856",en,3,2,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+278,"The Societies Registration Act, 1860",en,22,11,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+279,"The Divorce Act, 1869",en,68,39,1.0,19,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+280,"The Pensions Act, 1871",en,14,5,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+281,"THE SATI REGULATION, 1829",en,4,3,0.02247191011235955,0,False,False,False,False,True,
+282,"The Penal Code, 1860",en,590,127,1.0,364,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+283,"The Canals Act, 1864",en,21,7,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+284,"The Acting Judges Act, 1867",en,2,2,0.17647058823529413,0,False,False,False,False,True,
+285,"The Evidence Act, 1872",en,215,84,1.0,99,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+286,"The Carriers Act, 1865",en,12,5,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+287,"THE GOVERNMENT INDEMNITY REGULATION, 1822",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+288,"The Stage-Carriages Act, 1861",en,25,14,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+289,"THE WILLS AND INTESTACY REGULATION, 1799",en,7,2,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+290,"THE LAND-REVENUE (SETTLEMENT AND DEPUTY COLLECTORS) REGULATION, 1833",en,13,6,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+291,"The Cattle-trespass Act, 1871",en,40,17,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+292,"The Judicial Officer's Protection Act, 1850",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+293,"The Public Gambling Act, 1867",en,14,7,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+294,"The Public Servants (Inquiries) Act, 1850",en,21,8,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+295,"THE CHARITABLE ENDOWMENTS PUBLIC BUILDINGS AND ESCHEATS REGULATION, 1810",en,15,10,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+296,"THE STATE PRISONERS REGULATION, 1818",en,17,12,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+297,"The Legal Representative Suits Act, 1855",en,2,2,0.0,0,False,False,False,False,True,
+298,"The Court-fees Act, 1870",en,64,24,1.0,32,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+299,"The Tolls Act, 1851",en,13,2,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+300,"পাট আইন, ২০১৭",bn,36,23,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+301,"বাংলাদেশ উন্নয়ন গবেষণা প্রতিষ্ঠান আইন, ২০১৭",bn,30,16,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+302,"বেসামরিক বিমান চলাচল কর্তৃপক্ষ আইন, ২০১৭",bn,42,16,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+303,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১৭",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+304,"ক্যাডেট কলেজ আইন, ২০১৭",bn,19,11,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+305,"বাংলাদেশ ধান গবেষণা ইনস্টিটিউট আইন, ২০১৭",bn,34,6,1.0,14,True,False,False,True,False,title_in_training_context;text_in_training_context
+306,"বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট (বিনা) আইন, ২০১৭",bn,32,9,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+307,"বাংলাদেশ অ্যাক্রেডিটেশন কাউন্সিল আইন, ২০১৭",bn,30,17,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+308,"বাংলাদেশ গম ও ভুট্টা গবেষণা ইনস্টিটিউট আইন, ২০১৭",bn,33,7,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+309,"বাংলাদেশ পরমাণু শক্তি কমিশন আইন, ২০১৭",bn,35,14,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+310,"বাল্যবিবাহ নিরোধ আইন, ২০১৭",bn,22,13,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+311,"নির্দিষ্টকরণ আইন, ২০১৭",bn,3,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+312,"স্থাবর সম্পত্তি অধিগ্রহণ ও হুকুমদখল আইন, ২০১৭",bn,69,44,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+313,"বাংলাদেশ শিপিং কর্পোরেশন আইন, ২০১৭",bn,40,22,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+314,"বাংলাদেশ কৃষি গবেষণা ইনস্টিটিউট (বারি) আইন, ২০১৭",bn,31,7,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+315,"বেসামরিক বিমান চলাচল আইন, ২০১৭",bn,68,48,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+316,"বাংলাদেশ জীববৈচিত্র্য আইন, ২০১৭",bn,73,52,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+317,"বাংলাদেশ পল্লী উন্নয়ন একাডেমি আইন, ২০১৭",bn,29,11,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+318,"বাংলাদেশ পাট গবেষণা ইনস্টিটিউট আইন, ২০১৭",bn,33,5,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+319,"বাংলাদেশ সড়ক পরিবহণ কর্তৃপক্ষ আইন, ২০১৭",bn,30,15,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+320,"অর্থ আইন, ২০১৭",bn,72,34,1.0,25,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+321,"আইন, ২০১৭",bn,91,20,1.0,40,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+322,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১৪",bn,3,1,0.7142857142857143,1,False,False,False,True,False,text_in_training_context
+323,"ইনভেস্টমেন্ট কর্পোরেশন অব বাংলাদেশ আইন, ২০১৪",bn,63,34,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+324,"ডিঅক্সিরাইবোনিউক্লিক এসিড (ডিএনএ) আইন, ২০১৪",bn,46,26,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+325,"নির্দিষ্টকরণ আইন, ২০১৪",bn,3,1,0.725,1,False,False,False,True,False,text_in_training_context
+326,"অর্থ আইন, ২০১৪",bn,79,39,1.0,22,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+327,"রাজশাহী কৃষি উন্নয়ন ব্যাংক আইন, ২০১৪",bn,54,35,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+328,"বাংলাদেশ হোটেল ও রেস্তোরাঁ আইন, ২০১৪",bn,29,17,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+329,"পল্লী সঞ্চয় ব্যাংক আইন, ২০১৪",bn,51,27,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+330,"পার্বত্য চট্টগ্রাম উন্নয়ন বোর্ড আইন, ২০১৪",bn,27,12,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+331,"বাংলাদেশ সাংবাদিক কল্যাণ ট্রাস্ট আইন, ২০১৪",bn,20,9,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+332,"উপানুষ্ঠানিক শিক্ষা আইন, ২০১৪",bn,43,25,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+333,"গ্রাম সরকার (রহিতকরণ) আইন, ২০০৯",bn,3,0,0.15384615384615385,0,False,False,False,False,True,
+334,"তথ্য অধিকার আইন, ২০০৯",bn,64,38,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+335,"সন্ত্রাস বিরোধী আইন, ২০০৯",bn,80,50,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+336,"নির্দিষ্টকরণ আইন, ২০০৯",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+337,"স্থানীয় সরকার (সিটি কর্পোরেশন) আইন, ২০০৯",bn,170,113,1.0,21,True,False,False,True,False,title_in_training_context;text_in_training_context
+338,"সরকারি অর্থ ও বাজেট ব্যবস্থাপনা আইন, ২০০৯",bn,33,23,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+339,"অর্থ (২০০৮-২০০৯ অর্থ বৎসর) আইন, ২০০৯",bn,58,30,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+340,"বরিশাল মহানগরী পুলিশ আইন, ২০০৯",bn,130,89,1.0,16,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+341,"অর্থ (২০০৭-২০০৮ অর্থ বৎসর) আইন, ২০০৯",bn,72,33,1.0,14,True,False,False,True,False,title_in_training_context;text_in_training_context
+342,"বাংলাদেশ টেলিভিশনের জন্য টেরেস্ট্রিয়াল টেলিভিশন সম্প্রচার সুবিধা সংরক্ষণ আইন, ২০০৯",bn,15,4,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+343,"পদ্মা বহুমুখী সেতু প্রকল্প (ভূমি অধিগ্রহণ) আইন, ২০০৯",bn,10,4,0.4444444444444444,0,False,False,False,False,True,
+344,"নির্বাচন কমিশন সচিবালয় আইন, ২০০৯",bn,23,14,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+345,"নির্দিষ্টকরণ (২০০৮-০৯ অর্থ বৎসর) আইন, ২০০৯",bn,4,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+346,"ট্রেডমার্ক আইন, ২০০৯",bn,191,122,1.0,27,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+347,"নির্দিষ্টকরণ (সম্পূরক) (২০০৭-০৮ অর্থ বৎসর) আইন, ২০০৯",bn,4,1,0.7297297297297297,2,False,False,False,True,False,text_in_training_context
+348,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০৯",bn,3,1,0.8095238095238095,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+349,"স্থানীয় সরকার (ইউনিয়ন পরিষদ) আইন, ২০০৯",bn,158,103,1.0,21,True,False,False,True,False,title_in_training_context;text_in_training_context
+350,"সিলেট মহানগরী পুলিশ আইন, ২০০৯",bn,129,89,1.0,16,True,False,False,True,False,title_in_training_context;text_in_training_context
+351,"বেগম রোকেয়া বিশ্ববিদ্যালয়, রংপুর আইন, ২০০৯",bn,88,23,1.0,36,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+352,"মোবাইল কোর্ট আইন, ২০০৯",bn,19,11,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+353,"নির্দিষ্টকরণ (২০০৭-০৮ অর্থ বৎসর) আইন, ২০০৯",bn,4,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+354,"ভোক্তা অধিকার সংরক্ষণ আইন, ২০০৯",bn,104,70,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+355,"স্থানীয় সরকার (পৌরসভা) আইন, ২০০৯",bn,170,117,1.0,20,True,False,False,True,False,title_in_training_context;text_in_training_context
+356,"নির্দিষ্টকরণ (সম্পূরক) (২০০৬-০৭ অর্থ বৎসর) আইন, ২০০৯",bn,4,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+357,"ভোটার তালিকা আইন, ২০০৯",bn,29,12,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+358,"অর্থ আইন, ২০০৯",bn,48,18,1.0,19,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+359,"জাতীয় মানবাধিকার কমিশন আইন, ২০০৯",bn,37,25,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+360,"বাংলাদেশ ইউনিভার্সিটি অব প্রফেশনালস আইন, ২০০৯",bn,101,48,1.0,24,True,False,False,True,False,title_in_training_context;text_in_training_context
+361,"The Bangladesh National Anthem, Flag and Emblem Order, 1972 (President's Order)",en,1,0,0.0,0,True,False,False,True,False,title_in_training_context
+362,"The Ministers, Ministers of State and Deputy Ministers (Remuneration and Privileges) Act, 1973",en,29,8,1.0,14,True,False,False,True,False,title_in_training_context;text_in_training_context
+363,"The Appropriation (Vote on Account) Act, 1973",en,3,1,0.875,1,False,False,False,True,False,text_in_training_context
+364,"The Bangladesh (Adaptation of University Laws) Ordinance, 1972",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+365,"The Finance Order, 1972 (President's Order)",en,27,4,1.0,18,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+366,"রাজস্ব নীতি ও রাজস্ব ব্যবস্থাপনা (সংশোধন) অধ্যাদেশ, ২০২৫",bn,5,4,0.21428571428571427,0,False,False,True,False,False,amendment_or_finance_act
+367,"বঙ্গমাতা শেখ ফজিলাতুন্নেছা মুজিব মেডিকেল বিশ্ববিদ্যালয়, সিলেট (সংশোধন) অধ্যাদেশ, ২০২৫",bn,10,7,0.5081967213114754,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+368,"জাতীয় মুক্তিযোদ্ধা কাউন্সিল (সংশোধন) অধ্যাদেশ, ২০২৫",bn,19,10,1.0,5,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+369,"International Crimes (Tribunals) (Amendment) Ordinance, 2025",en,7,3,0.38095238095238093,0,False,False,True,False,False,amendment_or_finance_act
+370,"স্থানীয় সরকার (ইউনিয়ন পরিষদ) (সংশোধন) অধ্যাদেশ, ২০২৫",bn,5,2,0.34782608695652173,0,False,False,True,False,False,amendment_or_finance_act
+371,"গ্রামীণ ব্যাংক (সংশোধন) অধ্যাদেশ, ২০২৫",bn,21,15,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+372,"নির্দিষ্টকরণ অধ্যাদেশ, ২০২৫",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+373,"জুলাই গণঅভ্যুত্থানে শহিদ পরিবার এবং জুলাই যোদ্ধাদের কল্যাণ ও পুনর্বাসন অধ্যাদেশ, ২০২৫",bn,37,16,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+374,"বঙ্গবন্ধু বিজ্ঞান ও প্রযুক্তি ফেলোশিপ ট্রাস্ট (সংশোধন) অধ্যাদেশ, ২০২৫",bn,7,1,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+375,"বঙ্গবন্ধু ক্রীড়াসেবী কল্যাণ ফাউন্ডেশন (সংশোধন) অধ্যাদেশ, ২০২৫",bn,18,9,1.0,3,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+376,"The Excises and Salt (Amendment) Ordinance, 2025",en,2,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+377,"সরকারি চাকরি (সংশোধন) অধ্যাদেশ, ২০২৫",bn,6,4,0.42105263157894735,0,True,False,True,True,False,title_in_training_context;amendment_or_finance_act
+378,"নির্দিষ্টকরণ (সম্পূরক) অধ্যাদেশ, ২০২৫",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+379,"স্থানীয় সরকার (সিটি কর্পোরেশন) (দ্বিতীয় সংশোধন) অধ্যাদেশ, ২০২৫",bn,5,4,0.3333333333333333,0,False,False,True,False,False,amendment_or_finance_act
+380,"ভোটার তালিকা (সংশোধন) অধ্যাদেশ, ২০২৫",bn,3,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+381,"মহেশখালী সমন্বিত উন্নয়ন কর্তৃপক্ষ অধ্যাদেশ, ২০২৫",bn,56,29,1.0,15,True,False,False,True,False,title_in_training_context;text_in_training_context
+382,"সরকারি হিসাব নিরীক্ষা অধ্যাদেশ, ২০২৫",bn,20,13,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+383,"জাতীয় ক্রীড়া পরিষদ (সংশোধন) অধ্যাদেশ, ২০২৫",bn,12,5,1.0,3,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+384,"জাতীয় সংসদের নির্বাচনি এলাকার সীমানা নির্ধারণ (সংশোধন) অধ্যাদেশ, ২০২৫",bn,2,1,0.32,0,False,False,True,False,False,amendment_or_finance_act
+385,"সরকারি চাকরি (দ্বিতীয় সংশোধন) অধ্যাদেশ, ২০২৫",bn,6,4,0.38095238095238093,0,False,False,True,False,False,amendment_or_finance_act
+386,"Code of Criminal Procedure (Second Amendment) Ordinance, 2025",en,38,15,1.0,19,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+387,"শেখ হাসিনা পল্লী উন্নয়ন একাডেমি, জামালপুর (সংশোধন) অধ্যাদেশ, ২০২৫",bn,7,2,0.782608695652174,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+388,"নারী ও শিশু নির্যাতন দমন (সংশোধন) অধ্যাদেশ, ২০২৫",bn,37,25,1.0,3,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+389,"ব্যাংক রেজল্যুশন অধ্যাদেশ, ২০২৫",bn,195,131,1.0,22,True,False,False,True,False,title_in_training_context;text_in_training_context
+390,"শেখ হাসিনা মেডিক্যাল বিশ্ববিদ্যালয়, খুলনা, (সংশোধন) অধ্যাদেশ, ২০২৫",bn,10,0,1.0,7,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+391,"সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫",bn,89,60,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+392,"সুপ্রীম কোর্টের বিচারক নিয়োগ অধ্যাদেশ, ২০২৫",bn,25,17,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+393,"গাজীপুর ডিজিটাল ইউনিভার্সিটি (সংশোধন) অধ্যাদেশ, ২০২৫",bn,3,2,0.38095238095238093,0,False,False,True,False,False,amendment_or_finance_act
+394,"মূল্য সংযোজন কর ও সম্পূরক শুল্ক (সংশোধন) অধ্যাদেশ, ২০২৫",bn,14,10,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+395,"Code of Civil Procedure (Amendment) Ordinance, 2025",en,16,10,1.0,2,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+396,"পাবলিক প্রকিউরমেন্ট (সংশোধন) অধ্যাদেশ, ২০২৫",bn,35,14,1.0,13,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+397,"বঙ্গবন্ধু দারিদ্র্য বিমোচন ও পল্লী উন্নয়ন একাডেমি (সংশোধন) অধ্যাদেশ, ২০২৫",bn,7,5,0.6,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+398,"বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ (সংশোধন) অধ্যাদেশ, ২০২৫",bn,2,1,0.34782608695652173,0,False,False,True,False,False,amendment_or_finance_act
+399,"রাজস্ব নীতি ও রাজস্ব ব্যবস্থাপনা অধ্যাদেশ, ২০২৫",bn,18,9,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+400,"পরিত্যক্ত বাড়ি (সম্পূরক বিধানাবলি) (সংশোধন) অধ্যাদেশ, ২০২৫",bn,4,2,0.34782608695652173,0,False,False,True,False,False,amendment_or_finance_act
+401,"অর্থ সংক্রান্ত কতিপয় আইন (সংশোধন) অধ্যাদেশ, ২০২৫",bn,71,56,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+402,"স্থানীয় সরকার (সিটি কর্পোরেশন) (সংশোধন) অধ্যাদেশ, ২০২৫",bn,4,1,0.34782608695652173,0,False,False,True,False,False,amendment_or_finance_act
+403,"Code of Criminal Procedure (Amendment) Ordinance, 2025",en,2,1,0.5217391304347826,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+404,"আইনগত সহায়তা প্রদান (সংশোধন) অধ্যাদেশ, ২০২৫",bn,21,10,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+405,"বিশ্ববিদ্যালয় সংক্রান্ত কতিপয় আইন (সংশোধন) অধ্যাদেশ, ২০২৫",bn,16,7,1.0,2,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+406,"International Crimes (Tribunals) (Second Amendment) Ordinance, 2025",en,3,2,0.34782608695652173,0,False,False,True,False,False,amendment_or_finance_act
+407,"বঙ্গবন্ধু শেখ মুজিবুর রহমান নভোথিয়েটার (সংশোধন) অধ্যাদেশ, ২০২৫",bn,6,2,0.7872340425531915,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+408,"Protection and Conservation of Fish (Amendment) Ordinance, 2025",en,4,1,1.0,3,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+409,"বঙ্গবন্ধু শেখ মুজিব মেডিক্যাল বিশ্ববিদ্যালয় (সংশোধন) অধ্যাদেশ, ২০২৫",bn,8,2,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+410,"স্থানীয় সরকার (পৌরসভা) (সংশোধন) অধ্যাদেশ, ২০২৫",bn,4,1,0.38095238095238093,0,False,False,True,False,False,amendment_or_finance_act
+411,"সন্ত্রাস বিরোধী (সংশোধন) অধ্যাদেশ, ২০২৫",bn,4,2,0.42105263157894735,0,False,False,True,False,False,amendment_or_finance_act
+412,"অর্থ অধ্যাদেশ, ২০২৫",bn,307,212,1.0,17,True,False,False,True,False,title_in_training_context;text_in_training_context
+413,"শেখ রাসেল পল্লী উন্নয়ন একাডেমি, রংপুর (সংশোধন) অধ্যাদেশ, ২০২৫",bn,6,2,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+414,"জাতীয় সংসদ (সংরক্ষিত মহিলা আসন) নির্বাচন আইন, ২০০৪",bn,60,38,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+415,"বাংলাদেশ পশু ও পশুজাত পণ্য সঙ্গনিরোধ আইন, ২০০৫",bn,31,15,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+416,"আদালত সংস্কার বাস্তবায়ন (সহায়ক বিধান) আইন, ২০০৪",bn,7,5,0.631578947368421,1,False,False,False,True,False,text_in_training_context
+417,ব্যক্তি মালিকানাধীন সড়ক পরিবহন শ্রমিক কল্যাণ তহবিল,bn,24,14,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+418,"বিরোধ মীমাংসা (পৌর এলাকা) বোর্ড আইন, ২০০৪",bn,27,19,0.3684210526315789,0,False,False,False,False,True,
+419,"পশুরোগ আইন, ২০০৫",bn,45,25,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+420,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০৫",bn,3,1,0.47619047619047616,0,False,False,False,False,True,
+421,"জাতীয় কম্পিউটার প্রশিক্ষণ ও গবেষণা একাডেমী আইন, ২০০৫",bn,24,10,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+422,"খুলনা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০৩",bn,79,23,1.0,32,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+423,"জগন্নাথ বিশ্ববিদ্যালয় আইন, ২০০৫",bn,86,18,1.0,45,True,False,False,True,False,title_in_training_context;text_in_training_context
+424,"বেসরকারী শিক্ষক নিবন্ধন ও প্রত্যয়ন কর্তৃপক্ষ আইন, ২০০৫",bn,24,12,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+425,"ঢাকা প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়, গাজীপুর আইন,২০০৩",bn,79,23,1.0,32,True,False,False,True,False,title_in_training_context;text_in_training_context
+426,"অর্থ আইন, ২০০৫",bn,45,25,1.0,11,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+427,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০৪",bn,3,1,0.475,0,False,False,False,False,True,
+428,"রাজশাহী প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০৩",bn,79,24,1.0,32,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+429,"নির্দিষ্টকরণ আইন, ২০০৫",bn,3,1,0.4878048780487805,0,False,False,False,False,True,
+430,"ধূমপান ও তামাকজাত দ্রব্য ব্যবহার (নিয়ন্ত্রণ) আইন, ২০০৫",bn,22,9,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+431,"নির্দিষ্টকরণ আইন, ২০০৪",bn,3,1,0.48717948717948717,0,False,False,False,False,True,
+432,"বাংলাদেশ পেট্রোলিয়াম ইন্সটিটিউট আইন, ২০০৪",bn,23,12,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+433,"বাংলাদেশ কর্মচারী কল্যাণ বোর্ড আইন, ২০০৪",bn,50,26,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+434,"বিশেষ আদালত (অতিরিক্ত দায়িত্ব) আইন, ২০০৩",bn,9,5,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+435,"দুর্নীতি দমন কমিশন আইন, ২০০৪",bn,48,29,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+436,"অর্থ আইন, ২০০৪",bn,79,43,1.0,15,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+437,"জন্ম ও মৃত্যু নিবন্ধন আইন, ২০০৪",bn,31,15,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+438,"The Appropriation (Supplementary) Act, 1981",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+439,"The Medical Practice and Private Clinics and Laboratories (Regulation) Ordinance, 1982",en,15,3,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+440,"The Appropriation (Railways) Act, 1981",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+441,"The Bangladesh Export Processing Zones Authority Act, 1980",en,37,6,1.0,21,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+442,"The Finance Act, 1981",en,18,3,1.0,13,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+443,"The Appropriation Act, 1981",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+444,"The Bangladesh Consumer Supplies Corporation (Repeal) Act, 1981",en,2,0,0.3333333333333333,0,False,False,False,False,True,
+445,"The Appropriation (Railways Supplementary) Act, 1981",en,3,0,0.7555555555555555,2,False,True,False,True,False,title_in_training_question_or_answer;text_in_training_context
+446,"The Administrative Tribunals Act, 1980",en,17,2,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+447,"ইসলামী বিশ্ববিদ্যালয় আইন, ১৯৮০",bn,70,33,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+448,"The Finance Act, 1980",en,16,2,1.0,12,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+449,"The Public Examinations (Offences) Act, 1980",en,14,0,1.0,12,True,False,False,True,False,title_in_training_context;text_in_training_context
+450,"The Appropriation Act, 1980",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+451,"The Members of Parliament (Determination of Dispute) Act, 1980",en,7,0,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+452,"The Bangladesh Abandoned Children (Special Provisions) (Repeal) Ordinacne, 1982",en,1,0,0.15789473684210525,0,False,False,False,False,True,
+453,"বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ আইন, ২০১২",bn,130,84,1.0,20,True,False,False,True,False,title_in_training_context;text_in_training_context
+454,"পর্নোগ্রাফি নিয়ন্ত্রণ আইন, ২০১২",bn,18,9,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+455,"দেওয়াল লিখন ও পোস্টার লাগানো (নিয়ন্ত্রণ) আইন, ২০১২",bn,12,7,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+456,"অপরাধ সম্পর্কিত বিষয়ে পারস্পরিক সহায়তা আইন, ২০১২",bn,52,29,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+457,"Public Servants (Retirement) (Amendment) Act, 2012",en,3,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+458,"মানব পাচার প্রতিরোধ ও দমন আইন, ২০১২",bn,64,37,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+459,"হিন্দু বিবাহ নিবন্ধন আইন, ২০১২",bn,15,9,0.4,0,False,False,False,False,True,
+460,"টেকসই ও নবায়নযোগ্য জ্বালানি উন্নয়ন কর্তৃপক্ষ আইন, ২০১২",bn,36,14,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+461,"প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্ট আইন, ২০১২",bn,26,11,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+462,"মূল্য সংযোজন কর ও সম্পূরক শুল্ক আইন, ২০১২",bn,204,137,1.0,21,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+463,"বাংলাদেশ ফলিত পুষ্টি গবেষণা ও প্রশিক্ষণ ইনস্টিটিউট আইন, ২০১২",bn,25,6,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+464,"পাওয়ার অব অ্যাটর্নি আইন, ২০১২",bn,23,11,0.75,1,False,False,False,True,False,text_in_training_context
+465,"নির্দিষ্টকরণ আইন, ২০১২",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+466,"মানিলন্ডারিং প্রতিরোধ আইন, ২০১২",bn,64,46,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+467,"প্রতিযোগিতা আইন, ২০১২",bn,67,33,1.0,17,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+468,"দুর্যোগ ব্যবস্থাপনা আইন, ২০১২",bn,85,46,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+469,"পাবলিক বিশ্ববিদ্যালয় শিক্ষক (অবসর গ্রহণ) (বিশেষ বিধান) আইন, ২০১২",bn,4,2,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+470,"বন্যপ্রাণী (সংরক্ষণ ও নিরাপত্তা) আইন, ২০১২",bn,77,52,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+471,"ঢাকা পরিবহন সমন্বয় কর্তৃপক্ষ আইন, ২০১২",bn,30,11,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+472,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১২",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+473,"বাংলাদেশ কৃষি গবেষণা কাউন্সিল আইন, ২০১২",bn,44,22,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+474,"পল্লী উন্নয়ন একাডেমি, গোপালগঞ্জ আইন, ২০১২",bn,26,10,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+475,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০২১",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+476,"নির্দিষ্টকরণ আইন, ২০২১",bn,3,1,0.775,1,False,False,False,True,False,text_in_training_context
+477,"Bangladesh Legal Practitioners and Bar Council (Amendment) Act, 2021",en,4,1,1.0,3,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+478,"হজ ও ওমরাহ ব্যবস্থাপনা আইন, ২০২১",bn,27,19,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+479,"Intermediate and Secondary Education (Amendment) Act, 2021",en,2,0,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+480,"Bangladesh House Building Finance Corporation (Amendment) Act, 2021",en,30,11,1.0,14,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+481,"জাতীয় সংসদের নির্বাচনি এলাকার সীমানা নির্ধারণ আইন, ২০২১",bn,12,4,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+482,"বাংলাদেশ শিশু হাসপাতাল ও ইনস্টিটিউট আইন, ২০২১",bn,33,20,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+483,"বাংলাদেশ ট্রাভেল এজেন্সি (নিবন্ধন ও নিয়ন্ত্রণ) (সংশোধন) আইন, ২০২১",bn,8,6,0.3,0,False,False,True,False,False,amendment_or_finance_act
+484,"ব্যাংকার বহি সাক্ষ্য আইন, ২০২১",bn,22,14,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+485,"বাংলাদেশ ট্যুর অপারেটর ও ট্যুর গাইড (নিবন্ধন ও পরিচালনা) আইন, ২০২১",bn,25,12,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+486,"অর্থ আইন, ২০২১",bn,71,38,1.0,15,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+487,"বাংলাদেশ মাদ্রাসা শিক্ষাবোর্ড (সংশোধন) আইন, ২০২১",bn,2,1,0.13636363636363635,0,False,False,True,False,False,amendment_or_finance_act
+488,"শিশু দিবাযত্ন কেন্দ্র আইন, ২০২১",bn,38,22,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+489,"বিরোধীদলের নেতা এবং উপনেতা (পারিতোষিক ও বিশেষাধিকার) আইন, ২০২১",bn,6,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+490,"বাংলাদেশ জাতীয় আরকাইভস আইন, ২০২১",bn,33,20,0.7368421052631579,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+491,"গান্ধী আশ্রম (ট্রাস্টি বোর্ড) আইন, ২০২১",bn,19,7,0.8974358974358975,2,False,False,False,True,False,text_in_training_context
+492,"বাংলাদেশ সুপ্রীম কোর্টের বিচারক (পারিতোষিক ও বিশেষাধিকার) আইন, ২০২১",bn,17,7,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+493,"Medical Degrees (Repeal) Act, 2021",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+494,"বাংলাদেশ সুপ্রীম কোর্টের বিচারক (ভ্রমণ ভাতা) আইন, ২০২১",bn,11,6,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+495,"বিদ্যুৎ ও জ্বালানীর দ্রুত সরবরাহ বৃদ্ধি (বিশেষ বিধান) (সংশোধন) আইন, ২০২১",bn,2,1,0.07407407407407407,0,False,False,True,False,False,amendment_or_finance_act
+496,"আয়োডিনযুক্ত লবণ আইন, ২০২১",bn,61,39,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+497,"Medical Colleges (Governing Bodies) (Repeal) Act, 2021",en,2,0,0.288135593220339,0,False,False,False,False,True,
+498,"বাংলাদেশ চলচ্চিত্র শিল্পী কল্যাণ ট্রাস্ট আইন, ২০২১",bn,23,7,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+499,"বিশেষ নিরাপত্তা বাহিনী (Special Security Force) আইন, ২০২১",bn,14,7,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+500,"The Civil Courts (Amendment) Act, 2021",en,4,0,1.0,3,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+501,"খুলনা মেডিক্যাল বিশ্ববিদ্যালয়, আইন, ২০২১",bn,76,41,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+502,"মহাসড়ক আইন, ২০২১",bn,32,21,0.9722222222222222,3,False,False,False,True,False,text_in_training_context
+503,"Territorial Waters and Maritime Zones (Amendment) Act, 2021",en,43,9,1.0,25,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+504,"কুড়িগ্রাম কৃষি বিশ্ববিদ্যালয় আইন, ২০২১",bn,80,32,1.0,16,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+505,"বাংলাদেশ কারিগরি শিক্ষা বোর্ড (সংশোধন) আইন, ২০২১",bn,2,1,0.13043478260869565,0,False,False,True,False,False,amendment_or_finance_act
+506,"The Eye Surgery (Restriction) Ordinance, 1960",en,6,2,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+507,"The Culturable Waste Land (Utilization) Ordinance, 1959 (East Pakistan Ordinance)",en,8,6,0.66,1,False,False,False,True,False,text_in_training_context
+508,"The Tea (Control of Prices, Distribution and Movement) Ordinance, 1960",en,34,9,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+509,"The Sairat Mahals (Management) Ordinance, 1959 (East Pakistan Ordinance)",en,4,2,0.7,2,False,False,False,True,False,text_in_training_context
+510,"The Probation of Offenders Ordinance, 1960",en,13,2,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+511,"The State Acquisition (Bonds) Act, 1957 (East Pakistan Act)",en,19,5,1.0,12,True,False,False,True,False,title_in_training_context;text_in_training_context
+512,"The Inland Water Transport Authority Ordinance, 1958 (East Pakistan Ordinance)",en,23,12,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+513,"The Government Fisheries (Protection) Ordinance, 1959 (East Pakistan Ordinance)",en,9,6,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+514,"The Commissions of Inquiry (Second) Ordinance, 1958 (East Pakistan Ordinance No. LI of 1958)",en,9,1,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+515,"The Chartered Accountants Ordinance, 1961",en,36,6,1.0,28,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+516,"The Private Forests Ordinance, 1959 (East Pakistan Ordinance)",en,79,36,1.0,29,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+517,"THE CHITTAGONG HILL-TRACTS EMPLOYMENT (RECORD OF SERVICES) REGULATION, 1959",en,1,0,0.3103448275862069,0,False,False,False,False,True,
+518,"The Cattle (Prevention of Trespass) Ordinance, 1959 (East Pakistan Ordinance)",en,2,2,0.18333333333333332,0,False,False,False,False,True,
+519,"The Forest Industries Development Corporation Ordinance, 1959 (East Pakistan Ordinance)",en,20,4,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+520,"The Public Investments (Financial Safeguards) Ordinance, 1960",en,9,1,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+521,"The Petroleum Products (Development Surcharge) Ordinance, 1961",en,6,3,0.5,1,False,False,False,True,False,text_in_training_context
+522,"The Claims for Maintenance (Recovery Abroad) Ordinance, 1959",en,5,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+523,"The Chittagong Muslim Institute Ordinance, 1959 (East Pakistan Ordinance)",en,4,1,0.48214285714285715,0,False,False,False,False,True,
+524,"The Undesirable Companies (Second) Ordinance, 1958 (East Pakistan Ordinance)",en,10,4,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+525,"The Power Alcohol Ordinance, 1959",en,8,1,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+526,"The Criminal Law Amendment Act, 1958",en,8,3,1.0,4,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+527,"The Dhanmandai Residential Zone (Termination of Lease) Ordinance, 1959 (East Pakistan Ordinance)",en,2,1,0.1935483870967742,0,False,False,False,False,True,
+528,"The Navy Ordinance, 1961",en,191,29,1.0,147,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+529,"The State Acquisition (Ad-interim Payment) Act, 1957 (East Pakistan Act)",en,4,2,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+530,"The Notaries Ordinance, 1961",en,14,2,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+531,"The Muslim Family Laws Ordinance, 1961",en,11,4,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+532,"THE CHITTAGONG HILL-TRACTS AERIAL ROPEWAYS REGULATION, 1960",en,12,6,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+533,"The Essential Services (Second) Ordinance, 1958 (East Pakistan Ordinance)",en,5,0,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+534,"The Agricultural Census Act, 1958",en,12,7,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+535,"The Film Development Corporation Act, 1957 (East Pakistan Act)",en,48,21,1.0,19,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+536,"The Rent Receipt Ordinance, 1959 (East Pakistan Ordinance)",en,1,1,0.2222222222222222,0,False,False,False,False,True,
+537,"The Chittagong Hill-tracts (Land Acquisition) Regulation, 1958",en,5,0,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+538,"The Industrial Relations (Regulation) (Repeal) Ordinance, 1984",en,1,0,0.13333333333333333,0,False,False,False,False,True,
+539,"The Chief Election Commissioner and Election Commissioners (Remuneration and Privileges) Ordinance, 1983",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+540,"The Santosh Islamic University (Board of Trustees) Ordinance, 1983",en,13,6,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+541,"The Foreign Voluntary Organisations (Acquisition of Immovable Property) Regulation Ordinance, 1983",en,4,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+542,"The Agricultural Labour (Minimum Wages) Ordinance, 1984",en,8,3,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+543,"The Armed Police Battalions Ordinance, 1979",en,28,11,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+544,"The Chittagong Metropolitan Police Ordinance, 1978",en,124,24,1.0,92,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+545,"The Note-Books (Prohibition) Act, 1980",en,5,2,0.7391304347826086,1,False,False,False,True,False,text_in_training_context
+546,"The Bangladesh Telegraph and Telephone Board Ordinance, 1979",en,21,6,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+547,"The Appropriation (Supplementary) Ordinance, 1978",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+548,"The Appropriation (Railways Supplementary) Act, 1980",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+549,"The Appropriation (Railways) Act, 1979",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+550,"The Banks and Financial Institutions Laws Amendment Act, 1980",en,2,0,1.0,1,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+551,"The Appropriation (Railways Supplementary) Ordinance, 1978",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+552,"The Finance Act, 1979",en,16,3,1.0,13,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+553,"The Law Reforms Ordinance, 1978",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+554,"The University Laws Amendment Act, 1980",en,5,0,1.0,4,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+555,"The Appropriation Ordinance, 1978",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+556,"The Appropriation (Supplementary) Act, 1979",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+557,"The Appropriation Act, 1979",en,3,0,0.9534883720930233,2,False,False,False,True,False,text_in_training_context
+558,"The Appropriation (Railways) Ordinance, 1978",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+559,"The Appropriation (Supplementary) Act, 1980",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+560,"The Appropriation (Railways) Act, 1980",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+561,"The Government Servants (Review of Penalties) (Dissolution of Review Board) Ordinance, 1978",en,3,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+562,"The Foreign Private Investment (Promotion and Protection) Act, 1980",en,9,4,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+563,"The Finance Ordinance, 1978",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+564,"The Political Parties Ordinance, 1978",en,8,2,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+565,"The Appropriation (Railways Supplementary) Act, 1979",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+566,"The Ombudsman Act, 1980",en,20,6,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+567,"Evidence (Amendment) Act, 2022",en,27,11,1.0,12,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+568,"মোংলা বন্দর কর্তৃপক্ষ আইন, ২০২২",bn,73,46,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+569,"জেলা পরিষদ (সংশোধন) আইন, ২০২২",bn,9,5,0.6545454545454545,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+570,"জাতীয় মুক্তিযোদ্ধা কাউন্সিল আইন, ২০২২",bn,40,17,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+571,"প্রধান নির্বাচন কমিশনার ও অন্যান্য নির্বাচন কমিশনার নিয়োগ আইন, ২০২২",bn,9,5,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+572,"বাংলাদেশ তেল, গ্যাস ও খনিজসম্পদ কর্পোরেশন আইন, ২০২২",bn,44,21,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+573,"বাংলাদেশ পরমানু শক্তি কমিশন (সংশোধন) আইন, ২০২২",bn,3,2,0.13043478260869565,0,False,False,True,False,False,amendment_or_finance_act
+574,"চট্টগ্রাম বন্দর কর্তৃপক্ষ আইন, ২০২২",bn,76,47,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+575,"সরকারি ঋণ আইন, ২০২২",bn,53,40,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+576,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০২২",bn,3,1,0.7073170731707317,1,False,False,False,True,False,text_in_training_context
+577,"আইন, ২০২২",bn,95,28,1.0,32,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+578,"অর্থ আইন, ২০২২",bn,141,75,1.0,39,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+579,"বেসরকারি মেডিকেল কলেজ ও ডেন্টাল কলেজ আইন, ২০২২",bn,50,35,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+580,"বাংলাদেশ জাতীয় জাদুঘর আইন, ২০২২",bn,39,20,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+581,"বয়লার আইন, ২০২২",bn,60,40,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+582,"Bangladesh Parjatan Corporation (Amendment) Act, 2022",en,11,5,1.0,5,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+583,"আন্তর্জাতিক উদরাময় গবেষণা কেন্দ্র, বাংলাদেশ, আইন, ২০২২",bn,37,25,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+584,"বাণিজ্য সংগঠন আইন, ২০২২",bn,55,38,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+585,"স্থানীয় সরকার (পৌরসভা) (সংশোধন) আইন, ২০২২",bn,19,10,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+586,"নির্দিষ্টকরণ আইন, ২০২২",bn,3,1,0.725,1,False,False,False,True,False,text_in_training_context
+587,"The Dhaka Metropolitan Police Ordinance, 1976",en,123,22,1.0,85,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+588,"The Statutory Corporations (Delegation of Powers) (Repeal) Ordinance, 1976",en,1,0,0.23529411764705882,0,False,False,False,False,True,
+589,"The Primary Education Laws (Repeal) Act, 1974",en,1,0,0.26666666666666666,0,False,False,False,False,True,
+590,"The Muslim Marriages and Divorces (Registration) Act, 1974",en,16,6,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+591,"The Islamic Foundation Act, 1975",en,28,5,1.0,17,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+592,"The Appropriation (Railways) Ordinance, 1976",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+593,"The Bangladesh (Restoration of Evacuee Property) (Effect of Expiry) Act, 1975",en,2,1,0.358974358974359,0,False,False,False,False,True,
+594,"The Pharmacy Ordinance, 1976",en,35,19,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+595,"The Registration (Extension of Limitation) Ordinance, 1975",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+596,"The Bangladesh Laws (Amendment) Act, 1975",en,4,1,1.0,2,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+597,"The Prime Minister's (Remuneration and Privileges) Act, 1975",en,16,3,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+598,"The Record of Jute Growers (Border Areas) Act, 1974",en,17,5,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+599,"The Alienation of Land (Distressed Circumstances) (Restoration) Ordinance, 1976",en,10,1,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+600,"The District Administration (Repeal) Ordinance, 1975",en,1,0,0.0,0,False,False,False,False,True,
+601,"The Finance Act, 1975",en,10,2,1.0,8,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+602,"The Nationalised Banks (Transfer of Business) Act, 1975",en,11,3,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+603,"The Appropriation Ordinance, 1976",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+604,"The Extradition Act, 1974",en,25,12,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+605,"The Government Servants (Review of Penalties) Ordinance, 1975",en,10,2,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+606,"The Appropriation Act, 1975",en,3,0,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+607,"The Appropriation (Supplementary) Act, 1974",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+608,"The Appropriation (Supplementary) Ordinance, 1976",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+609,"The Islamic Development Bank Act, 1975",en,6,3,0.5652173913043478,1,False,False,False,True,False,text_in_training_context
+610,"The Appropriation (Vote on Account) Act, 1975",en,3,1,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+611,"The Universities Laws Amendment Ordinance, 1975",en,2,0,1.0,2,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+612,"The Oil and Gas Development Corporation (Repeal) Act, 1974",en,1,0,0.2702702702702703,0,False,False,False,False,True,
+613,"The Speaker and Deputy Speaker (Remuneration and Privileges) Act, 1974",en,7,4,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+614,"The Territorial Waters and Maritime Zones Act, 1974",en,58,11,1.0,34,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+615,"The Stamp Duties (Additional Modes of Payment) Act, 1974",en,3,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+616,"The Essential Services Laws (Amendment) Act, 1974",en,2,0,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+617,"The Appropriation (Vote on Account) Act, 1974",en,3,1,0.875,1,False,False,False,True,False,text_in_training_context
+618,"The President's (Remuneration and Privileges) Act, 1975",en,14,8,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+619,"The Appropriation (Supplementary) Act, 1975",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+620,"The Bangladesh Petroleum Act, 1974",en,10,2,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+621,"The Hundred-Taka Demonetised Notes (Mode of Payment and Recovery of Taxes) Act, 1975",en,8,2,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+622,"The Finance Act, 1974",en,20,9,1.0,10,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+623,"The ESSO Undertakings Acquisition Act, 1975",en,13,9,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+624,"The Finance Ordinance, 1976",en,10,2,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+625,"The Newspapers (Annulment of Declaration) (Repeal) Ordinance, 1976",en,1,0,0.25,0,False,False,False,False,True,
+626,"The Blind Relief (Donation of Eye) Act, 1975",en,8,1,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+627,"The Bidi Manufacture (Prohibition) Ordinance, 1975",en,5,3,0.46153846153846156,0,False,False,False,False,True,
+628,"The Bangladesh Jute Corporation (Repeal) Ordinance, 1976",en,1,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+629,"The Appropriation Act, 1974",en,3,0,0.9534883720930233,1,False,False,False,True,False,text_in_training_context
+630,"The Land Development Tax Ordinance, 1976",en,7,0,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+631,"The Jute Companies (Acquisition of Shares) Ordinance, 1975",en,10,3,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+632,"The Government of Bangladesh (Services) (Repeal) Ordinance, 1975",en,1,0,0.1875,0,False,False,False,False,True,
+633,"The Government-owned Newspapers (Management) Act, 1975",en,11,2,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+634,"The Bangladesh Government Hats and Bazars (Management) (Repeal) Ordinance, 1975",en,1,0,0.16666666666666666,0,False,False,False,False,True,
+635,"The Jatiya Rakkhi Bahini (Absorption in the Army) Ordinance, 1975",en,9,2,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+636,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯৩",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+637,"খনি ও খনিজ সম্পদ (নিয়ন্ত্রণ ও উন্নয়ন) আইন, ১৯৯২",bn,10,4,0.056338028169014086,0,False,False,False,False,True,
+638,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯২",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+639,"রাষ্ট্রপতি নির্বাচন আইন, ১৯৯১",bn,15,10,0.05714285714285714,0,False,False,False,False,True,
+640,"গণভোট আইন, ১৯৯১",bn,31,22,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+641,"The Local Government (Upazila Parishad and Upazila Administration Reorganisation) (Repeal) Act, 1992",en,5,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+642,"চিংড়ি চাষ অভিকর আইন, ১৯৯২",bn,11,5,0.8,1,False,False,False,True,False,text_in_training_context
+643,"বাংলাদেশ ট্রেড এন্ড ট্যারিফ কমিশন আইন, ১৯৯২",bn,26,14,0.5588235294117647,1,False,False,False,True,False,text_in_training_context
+644,"জাতীয় স্থানীয় সরকার ইনষ্টিটিউট আইন, ১৯৯২",bn,22,9,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+645,"বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন আইন, ১৯৯৩",bn,45,30,0.45794392523364486,0,False,False,False,False,True,
+646,"রাজশাহী মহানগরী পুলিশ আইন, ১৯৯২",bn,130,88,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+647,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৯১",bn,3,1,0.25,0,False,False,False,False,True,
+648,"আভ্যন্তরীণ নৌযান শ্রমিক (নিয়োগ-নিয়ন্ত্রণ) আইন, ১৯৯২",bn,12,4,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+649,"পানি সম্পদ পরিকল্পনা আইন, ১৯৯২",bn,25,13,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+650,"অর্থ আইন, ১৯৯৩",bn,44,25,1.0,12,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+651,"নির্দিষ্টকরণ আইন, ১৯৯২",bn,3,1,0.27586206896551724,0,False,False,False,False,True,
+652,"বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয় আইন, ১৯৯২",bn,57,40,1.0,2,False,False,False,True,False,text_in_training_context
+653,"বাংলাদেশ মহাকাশ গবেষণা ও দূর অনুধাবন প্রতিষ্ঠান আইন, ১৯৯১",bn,20,9,0.525,2,False,False,False,True,False,text_in_training_context
+654,"জাতীয় বিশ্ববিদ্যালয় আইন, ১৯৯২",bn,73,40,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+655,"অর্থ আইন, ১৯৯২",bn,53,33,1.0,12,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+656,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৯২",bn,3,1,0.34615384615384615,0,False,False,False,False,True,
+657,"The Finance Ordinance, 1982",en,2,0,0.5,1,False,False,False,True,False,text_in_training_context
+658,"The Off-shore Islands Development Board (Dissolution) Ordinance, 1982",en,2,1,0.1935483870967742,0,False,False,False,False,True,
+659,"The Bangladesh Railway Board (Repeal) Ordinance, 1983",en,1,0,0.2,0,False,False,False,False,True,
+660,"The Institute of Islamic Education and Research (Repeal) Ordinance, 1982",en,1,0,0.1111111111111111,0,False,False,False,False,True,
+661,"The Bangladesh Merchant Shipping Ordinance, 1983",en,602,225,1.0,319,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+662,"The Haor Development Board (Dissolution) Ordinance, 1982",en,2,1,0.20689655172413793,0,False,False,False,False,True,
+663,"The Attia Forest (Protection) Ordinance, 1982",en,4,2,0.25,0,False,False,False,False,True,
+664,"বাংলাদেশ ক্রীড়া শিক্ষা প্রতিষ্ঠান আইন, ২০২০",bn,27,12,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+665,"ভোটার তালিকা (সংশোধন) আইন, ২০২০",bn,2,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+666,"বাংলাদেশ ট্যারিফ কমিশন (সংশোধন) আইন, ২০২০",bn,8,6,0.42857142857142855,0,False,False,True,False,False,amendment_or_finance_act
+667,"বাংলাদেশ সরকারী কর্ম কমিশন আইন, ২০২৩",bn,21,11,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+668,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০২৩",bn,3,1,0.7380952380952381,1,False,False,False,True,False,text_in_training_context
+669,"সর্বজনীন পেনশন ব্যবস্থাপনা আইন, ২০২৩",bn,41,21,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+670,"আয়কর আইন, ২০২৩",bn,584,435,1.0,38,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+671,"হাট ও বাজার (স্থাপন ও ব্যবস্থাপনা) আইন, ২০২৩",bn,21,12,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+672,"চট্টগ্রাম শাহী জামে মসজিদ আইন, ২০২৩",bn,14,5,0.5,1,False,False,False,True,False,text_in_training_context
+673,"সরকারি চাকরি (সংশোধন) আইন, ২০২৩",bn,5,1,0.10526315789473684,0,False,False,True,False,False,amendment_or_finance_act
+674,"আইন, ২০২৩",bn,94,31,1.0,30,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+675,"Representation of the People (Amendment) Act, 2023",en,15,10,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+676,"নির্দিষ্টকরণ আইন, ২০২৩",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+677,"উন্নয়ন বোর্ড আইনসমূহ (রহিতকরণ) আইন, ২০২৩",bn,3,0,0.09523809523809523,0,False,False,False,False,True,
+678,"অর্থ আইন, ২০২৩",bn,32,19,1.0,6,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+679,"বাংলাদেশ সরকারি-বেসরকারি অংশীদারিত্ব (সংশোধন) আইন, ২০২৩",bn,13,8,0.21212121212121213,0,False,False,True,False,False,amendment_or_finance_act
+680,"বাংলাদেশ সুপ্রীম কোর্টের বিচারক (ছুটি, পেনশন ও বিশেষাধিকার) আইন, ২০২৩",bn,33,20,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+681,"এজেন্সি টু ইনোভেট (এটুআই) আইন, ২০২৩",bn,34,13,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+682,"বাংলাদেশ এনার্জি রেগুলেটরী কমিশন (সংশোধন) আইন, ২০২৩",bn,4,2,0.14130434782608695,0,False,False,True,False,False,amendment_or_finance_act
+683,"আইন, ২০২৩",bn,94,30,1.0,29,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+684,"ব্যাংক-কোম্পানী (সংশোধন) আইন, ২০২৩",bn,65,48,1.0,5,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+685,"যাকাত তহবিল ব্যবস্থাপনা আইন, ২০২৩",bn,23,12,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+686,"বাংলাদেশ নার্সিং ও মিডওয়াইফারি কাউন্সিল (সংশোধন) আইন, ২০২৩",bn,13,10,0.2894736842105263,0,True,False,True,True,False,title_in_training_context;amendment_or_finance_act
+687,"বাংলাদেশ সুগারক্রপ গবেষণা ইনস্টিটিউট আইন, ২০১৯",bn,37,11,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+688,"বাংলাদেশের পতাকাবাহী জাহাজ (স্বার্থরক্ষা) আইন, ২০১৯",bn,14,9,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+689,"আইন, ২০১৯",bn,115,57,1.0,28,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+690,"বাংলাদেশ শিল্প কারিগরি সহায়তা কেন্দ্র (বিটাক) আইন, ২০১৯",bn,26,14,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+691,"বাংলাদেশ জাতীয় সমাজকল্যাণ পরিষদ আইন, ২০১৯",bn,35,17,1.0,3,False,False,False,True,False,text_in_training_context
+692,"বাংলাদেশ ইপিজেড শ্রম আইন, ২০১৯",bn,262,182,1.0,36,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+693,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১৯",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+694,"উদ্ভিদের জাত সংরক্ষণ আইন, ২০১৯",bn,65,29,1.0,16,True,False,False,True,False,title_in_training_context;text_in_training_context
+695,"নির্দিষ্টকরণ আইন, ২০১৯",bn,3,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+696,"বাংলাদেশ ভেটেরিনারি কাউন্সিল আইন, ২০১৯",bn,66,28,1.0,18,True,False,False,True,False,title_in_training_context;text_in_training_context
+697,"বীমা কর্পোরেশন আইন, ২০১৯",bn,47,22,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+698,"প্রাণিকল্যাণ আইন, ২০১৯",bn,33,17,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+699,"রেলওয়ে নিরাপত্তা বাহিনী আইন, ২০১৬",bn,27,15,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+700,"বাংলাদেশ কোস্ট গার্ড আইন, ২০১৬",bn,167,103,1.0,26,True,False,False,True,False,title_in_training_context;text_in_training_context
+701,"বাংলাদেশ সেতু কর্তৃপক্ষ আইন, ২০১৬",bn,53,27,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+702,"রাষ্ট্রপতির অবসরভাতা, আনুতোষিক ও অন্যান্য সুবিধা আইন, ২০১৬",bn,11,6,0.3333333333333333,0,False,False,False,False,True,
+703,"যুবকল্যাণ তহবিল আইন, ২০১৬",bn,17,7,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+704,"কক্সবাজার উন্নয়ন কর্তৃপক্ষ আইন, ২০১৬",bn,68,35,1.0,21,True,False,False,True,False,title_in_training_context;text_in_training_context
+705,"এশিয়ান ইনফ্রাস্ট্রাকচার ইনভেস্টমেন্ট ব্যাংক আইন, ২০১৬",bn,8,0,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+706,"রেলওয়ে সম্পত্তি (অবৈধ দখল উদ্ধার) আইন, ২০১৬",bn,13,5,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+707,"বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ আইন, ২০১৬",bn,49,25,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+708,"চা আইন, ২০১৬",bn,50,26,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+709,"আইন, ২০১৬",bn,89,23,1.0,33,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+710,"রাজশাহী মেডিকেল বিশ্ববিদ্যালয় আইন, ২০১৬",bn,75,38,1.0,14,True,False,False,True,False,title_in_training_context;text_in_training_context
+711,"বাংলাদেশ চা শ্রমিক কল্যাণ তহবিল আইন, ২০১৬",bn,17,4,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+712,"চট্টগ্রাম মেডিকেল বিশ্ববিদ্যালয় আইন, ২০১৬",bn,75,39,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+713,"বিজ্ঞান ও প্রযুক্তি ফেলোশিপ ট্রাস্ট আইন, ২০১৬",bn,21,9,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+714,"বাংলাদেশ পেট্রোলিয়াম কর্পোরেশন আইন, ২০১৬",bn,40,14,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+715,"বাংলাদেশ ন্যাশনাল ক্যাডেট কোর আইন, ২০১৬",bn,26,17,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+716,"প্রতিরক্ষা কর্মবিভাগ (সর্বাধিনায়কতা) আইন, ২০১৬",bn,3,1,0.2261904761904762,0,False,False,False,False,True,
+717,"বৈদেশিক অনুদান (স্বেচ্ছাসেবামূলক কার্যক্রম) রেগুলেশন আইন, ২০১৬",bn,26,9,1.0,12,True,False,False,True,False,title_in_training_context;text_in_training_context
+718,"পায়রা বন্দর প্রকল্প (ভূমি অধিগ্রহণ) আইন, ২০১৬",bn,9,4,0.8157894736842105,2,False,False,False,True,False,text_in_training_context
+719,"রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ আইন, ২০১৬",bn,89,22,1.0,26,True,False,False,True,False,title_in_training_context;text_in_training_context
+720,"বঙ্গবন্ধু জাতীয় কৃষি পুরস্কার ট্রাস্ট আইন, ২০১৬",bn,24,11,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+721,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১৬",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+722,"অর্থ আইন, ২০১৬",bn,103,39,1.0,35,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+723,"নির্দিষ্টকরণ আইন, ২০১৬",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+724,"পেট্রোলিয়াম আইন, ২০১৬",bn,47,24,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+725,"বাস র্যাপিড ট্রানজিট (বিআরটি) আইন, ২০১৬",bn,60,31,1.0,14,True,False,False,True,False,title_in_training_context;text_in_training_context
+726,"বাংলাদেশ নার্সিং ও মিডওয়াইফারি কাউন্সিল আইন, ২০১৬",bn,55,26,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+727,"জাতির পিতার পরিবার-সদস্যগণের নিরাপত্তা (রহিতকরণ) অধ্যাদেশ, ২০২৪",bn,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+728,"বাংলাদেশ এনার্জি রেগুলেটরী কমিশন (সংশোধন) অধ্যাদেশ, ২০২৪",bn,2,0,0.08695652173913043,0,False,False,True,False,False,amendment_or_finance_act
+729,"শেখ হাসিনা জাতীয় যুব উন্নয়ন ইনস্টিটিউট (সংশোধন) অধ্যাদেশ, ২০২৪",bn,5,3,0.16,0,False,False,True,False,False,amendment_or_finance_act
+730,"Bangladesh Bank (Amendment) Ordinance, 2024",en,2,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+731,"জেলা পরিষদ (সংশোধন) অধ্যাদেশ, ২০২৪",bn,3,1,0.6390977443609023,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+732,"স্থানীয় সরকার (সিটি কর্পোরেশন) (সংশোধন) অধ্যাদেশ, ২০২৪",bn,3,1,0.6962962962962963,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+733,"স্থানীয় সরকার (পৌরসভা) (সংশোধন) অধ্যাদেশ, ২০২৪",bn,3,1,1.0,1,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+734,"পানি সরবরাহ ও পয়ঃনিষ্কাশন কর্তৃপক্ষ (সংশোধন) অধ্যাদেশ, ২০২৪",bn,4,3,0.23076923076923078,0,False,False,True,False,False,amendment_or_finance_act
+735,"উপজেলা পরিষদ (সংশোধন) অধ্যাদেশ, ২০২৪",bn,2,0,0.47282608695652173,0,False,False,True,False,False,amendment_or_finance_act
+736,"বিশেষ নিরাপত্তা বাহিনী (Special Security Force) (সংশোধন) অধ্যাদেশ, ২০২৪",bn,6,1,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+737,"বাংলাদেশ জাহাজ পুনঃপ্রক্রিয়াজাতকরণ আইন, ২০১৮",bn,53,31,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+738,"খ্রিস্টান ধর্মীয় কল্যাণ ট্রাস্ট আইন, ২০১৮",bn,23,6,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+739,"রংপুর মহানগরী পুলিশ আইন, ২০১৮",bn,130,103,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+740,"খুলনা উন্নয়ন কর্তৃপক্ষ আইন, ২০১৮",bn,90,37,1.0,30,True,False,False,True,False,title_in_training_context;text_in_training_context
+741,"সড়ক পরিবহণ আইন, ২০১৮",bn,164,121,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+742,"গাজীপুর মহানগরী পুলিশ আইন, ২০১৮",bn,131,103,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+743,"জাতীয় যুব উন্নয়ন ইনস্টিটিউট আইন, ২০১৮",bn,33,13,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+744,"ওয়েজ আর্নার্স কল্যাণ বোর্ড আইন, ২০১৮",bn,28,12,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+745,"বিদ্যুৎ আইন, ২০১৮",bn,65,40,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+746,"বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন আইন, ২০১৮",bn,56,34,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+747,"নির্দিষ্টকরণ আইন, ২০১৮",bn,3,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+748,"চট্টগ্রাম উন্নয়ন কর্তৃপক্ষ আইন, ২০১৮",bn,91,37,1.0,30,True,False,False,True,False,title_in_training_context;text_in_training_context
+749,"প্রেস ইনস্টিটিউট বাংলাদেশ (পিআইবি) আইন, ২০১৮",bn,28,11,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+750,"হিন্দুধর্মীয় কল্যাণ ট্রাস্ট আইন, ২০১৮",bn,25,6,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+751,"অর্থ আইন, ২০১৮",bn,59,33,1.0,17,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+752,"ওয়ান স্টপ সার্ভিস আইন, ২০১৮",bn,16,8,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+753,"বাংলাদেশ কলেজ অব ফিজিশিয়ানস্ এন্ড সার্জনস্ আইন, ২০১৮",bn,22,13,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+754,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১৮",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+755,"আইন, ২০১৮",bn,89,20,1.0,41,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+756,"বরেন্দ্র বহুমুখী উন্নয়ন কর্তৃপক্ষ আইন, ২০১৮",bn,29,7,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+757,"বাংলাদেশ পল্লী উন্নয়ন বোর্ড আইন, ২০১৮",bn,31,13,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+758,"যৌতুক নিরোধ আইন, ২০১৮",bn,11,4,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+759,"কৃষি কাজে ভূগর্ভস্থ পানি ব্যবস্থাপনা আইন, ২০১৮",bn,17,5,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+760,"রাজশাহী উন্নয়ন কর্তৃপক্ষ আইন, ২০১৮",bn,68,26,1.0,27,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+761,"বৌদ্ধ ধর্মীয় কল্যাণ ট্রাস্ট আইন, ২০১৮",bn,23,6,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+762,"বালাইনাশক (পেস্টিসাইডস) আইন, ২০১৮",bn,43,27,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+763,"Sugar (Road Development Cess) (রহিতকরণ) আইন, ২০১৮",bn,2,0,0.2,0,False,False,False,False,True,
+764,"জাতীয় দক্ষতা উন্নয়ন কর্তৃপক্ষ আইন, ২০১৮",bn,29,16,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+765,"কবি নজরুল ইনস্টিটিউট আইন, ২০১৮",bn,23,10,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+766,"আবহাওয়া আইন, ২০১৮",bn,38,28,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+767,"বাংলাদেশ শিল্প প্রতিষ্ঠান জাতীয়করণ আইন, ২০১৮",bn,34,14,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+768,"ক্যান্টনমেন্ট আইন, ২০১৮",bn,285,228,1.0,19,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+769,"বীজ আইন, ২০১৮",bn,40,23,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+770,"বস্ত্র আইন, ২০১৮",bn,31,16,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+771,"কৃষি বিপণন আইন, ২০১৮",bn,40,18,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+772,"সিলেট মেডিকেল বিশ্ববিদ্যালয় আইন, ২০১৮",bn,70,39,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+773,"জাতীয় পরিকল্পনা ও উন্নয়ন একাডেমি আইন, ২০১৮",bn,22,8,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+774,"প্রতিরক্ষা-বাহিনীসমূহের প্রধানদের (নিয়োগ, বেতন, ভাতা এবং অন্যান্য সুবিধা) আইন, ২০১৮",bn,15,8,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+775,"জাতির পিতার প্রতিকৃতি সংরক্ষণ ও প্রদর্শন (রহিতকরণ) আইন, ২০০২",bn,3,0,0.0,0,False,False,False,False,True,
+776,"পুলিশ ষ্টাফ কলেজ আইন, ২০০২",bn,19,11,0.5277777777777778,2,False,False,False,True,False,text_in_training_context
+777,"ইমাম ও মুয়াজ্জিন কল্যাণ ট্রাস্ট আইন, ২০০১",bn,19,13,0.5,1,False,False,False,True,False,text_in_training_context
+778,"সমবায় সমিতি আইন, ২০০১",bn,133,101,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+779,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০২",bn,3,1,0.42105263157894735,0,False,False,False,False,True,
+780,"নির্দিষ্টকরণ আইন, ২০০৩",bn,3,1,0.46153846153846156,0,False,False,False,False,True,
+781,"বাংলাদেশ বেতার কর্তৃপক্ষ আইন, ২০০১",bn,23,9,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+782,"নির্দিষ্টকরণ আইন, ২০০২",bn,3,1,0.46153846153846156,0,False,False,False,False,True,
+783,"যৌথ অভিযান দায়মুক্তি আইন, ২০০৩",bn,6,3,0.0,0,False,False,False,False,True,
+784,"নিরাপদ রক্ত পরিসঞ্চালন আইন, ২০০২",bn,49,18,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+785,"অর্থ ঋণ আদালত আইন, ২০০৩",bn,107,68,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+786,"জননিরাপত্তা (বিশেষ বিধান) (রহিতকরণ) আইন, ২০০২",bn,3,0,0.0,0,False,False,False,False,True,
+787,"এসিড নিয়ন্ত্রণ আইন, ২০০২",bn,57,41,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+788,"বাংলাদেশ টেলিভিশন কর্তৃপক্ষ আইন, ২০০১",bn,21,8,0.9259259259259259,3,False,False,False,True,False,text_in_training_context
+789,"আইন-শৃঙ্খলা বিঘ্নকারী অপরাধ (দ্রুত বিচার) আইন, ২০০২",bn,17,11,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+790,"অগ্নি প্রতিরোধ ও নির্বাপণ আইন, ২০০৩",bn,36,29,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+791,"অর্থ আইন, ২০০৩",bn,58,33,1.0,10,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+792,"শেরেবাংলা কৃষি বিশ্ববিদ্যালয় আইন, ২০০১",bn,85,28,1.0,22,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+793,"এসিড অপরাধ দমন আইন, ২০০২",bn,33,23,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+794,"বেসরকারী শিক্ষা প্রতিষ্ঠান শিক্ষক ও কর্মচারী অবসর সুবিধা আইন, ২০০২",bn,19,7,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+795,"শিশু-মাতৃ স্বাস্থ্য ইনস্টিটিউট আইন, ২০০২",bn,26,13,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+796,"জাতির পিতার পরিবার-সদস্যগণের নিরাপত্তা (রহিতকরণ) আইন, ২০০১",bn,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+797,"চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ২০০৩",bn,79,23,1.0,32,True,False,False,True,False,title_in_training_context;text_in_training_context
+798,"বাংলাদেশ এনার্জি রেগুলেটরী কমিশন আইন, ২০০৩",bn,93,52,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+799,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০৩",bn,3,1,0.45,0,False,False,False,False,True,
+800,"পার্বত্য চট্টগ্রাম ভূমি-বিরোধ নিষ্পত্তি কমিশন আইন, ২০০১",bn,24,16,0.5058823529411764,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+801,"ভ্রমণ কর আইন, ২০০৩",bn,9,2,0.3673469387755102,0,True,False,False,True,False,title_in_training_context
+802,"অর্থ আইন, ২০০২",bn,104,49,1.0,28,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+803,"দ্রুত বিচার ট্রাইব্যুনাল আইন, ২০০২",bn,23,14,0.4375,0,False,False,False,False,True,
+804,"The General Clauses Act, 1897",en,22,8,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+805,"The Charitable Endowments Act, 1890",en,8,5,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+806,"The Civil Courts Act, 1887",en,26,7,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+807,"The Births, Deaths and Marriages Registration Act, 1886",en,10,3,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+808,"The Guardians and Wards Act, 1890",en,49,20,1.0,26,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+809,"The Agriculturists' Loans Act, 1884",en,6,2,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+810,"The Partition Act, 1893",en,7,5,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+811,"The Transfer of Property Act, 1882",en,171,60,1.0,95,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+812,"The Private Fisheries Protection Act, 1889",en,7,2,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+813,"The Metal Tokens Act, 1889",en,7,2,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+814,"The Suits Valuation Act, 1887",en,11,3,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+815,"The Telegraph Act, 1885",en,38,10,1.0,23,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+816,"The Excise (Malt Liquors) Act, 1890",en,1,1,0.2631578947368421,0,False,False,False,False,True,
+817,"The Protection of Muslim Pilgrims Act, 1896",en,7,5,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+818,"The Prisons Act, 1894",en,60,34,1.0,18,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+819,"The Easements Act, 1882",en,88,42,1.0,33,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+820,"The Railways Act, 1890",en,122,69,1.0,37,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+821,"The Government Grants Act, 1895",en,3,1,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+822,"The Land Improvement Loans Act, 1883",en,12,0,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+823,"The Small Cause Courts Act, 1887",en,22,8,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+824,"The Ferries Act, 1885",en,35,16,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+825,"The Explosives Act, 1884",en,20,2,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+826,"The Finance Ordinance, 1985",en,10,0,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+827,"The Finance Ordinance, 1984",en,13,3,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+828,"The Ghousul Azam Abdul Qader Jillani Mosque Trust (Repeal) Ordinance, 1985",en,1,0,0.10526315789473684,0,False,False,False,False,True,
+829,"The Khulna Metropolitan Police Ordinance, 1985",en,124,24,1.0,91,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+830,"ভূমি-খতিয়ান (পার্বত্য চট্টগ্রাম) অধ্যাদেশ, ১৯৮৪",bn,18,14,0.0625,0,False,False,False,False,True,
+831,"The Finance Ordinance, 1986",en,21,6,1.0,12,True,False,False,True,False,title_in_training_context;text_in_training_context
+832,"The Drugs (Supplementary Provisions) Ordinance, 1986",en,5,2,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+833,"The Bangladesh Women's Rehabilitation and Welfare Foundation (Repeal) Ordinance, 1984",en,1,0,0.15789473684210525,0,False,False,False,False,True,
+834,"The Public Corporations (Management Co-ordination) Ordinance, 1986",en,15,6,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+835,"The Ports Act, 1908",en,65,36,1.0,28,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+836,"The Mining Settlements Act, 1912",en,20,10,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+837,"The Administrator General's Act, 1913",en,43,15,1.0,20,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+838,"The Public Demands Recovery Act, 1913 (Bengal Act)",en,56,13,1.0,41,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+839,"The Mussalman Wakf Validating Act, 1913",en,5,3,0.6538461538461539,1,False,False,False,True,False,text_in_training_context
+840,"The Limitation Act, 1908",en,29,11,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+841,"The Explosive Substances Act, 1908",en,10,6,1.0,1,False,False,False,True,False,text_in_training_context
+842,"The Official Trustees Act, 1913",en,31,16,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+843,"The Registration Act, 1908",en,102,30,1.0,60,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+844,"The Whipping Act, 1909",en,8,5,0.5238095238095238,1,False,False,False,True,False,text_in_training_context
+845,"The White Phosphorus Matches Prohibition Act, 1913",en,5,2,0.5542168674698795,1,False,False,False,True,False,text_in_training_context
+846,"The Anand Marriage Act, 1909",en,5,1,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+847,"কর্মসংস্থান ব্যাংক আইন, ১৯৯৮",bn,35,17,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+848,"অর্থ আইন, ১৯৯৫",bn,87,27,1.0,39,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+849,"সংযুক্ত তহবিল (অগ্রিম মঞ্জুরী দান ও নির্দিষ্টকরণ) আইন, ১৯৯৬",bn,4,1,0.3103448275862069,0,False,False,False,False,True,
+850,"The Indemnity (Repeal) Act, 1996",en,2,0,0.0,0,False,False,False,False,True,
+851,"সংযুক্ত তহবিল (সম্পূরক মঞ্জুরী দান ও নির্দিষ্টকরণ) আইন, ১৯৯৬",bn,4,2,0.17142857142857143,0,False,False,False,False,True,
+852,"গ্রাম প্রতিরক্ষা দল আইন, ১৯৯৫",bn,12,4,0.3333333333333333,0,False,False,False,False,True,
+853,"বিমান-নিরাপত্তা বিরোধী অপরাধ দমন আইন, ১৯৯৭",bn,39,26,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+854,"অর্থ আইন, ১৯৯৭",bn,36,25,1.0,6,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+855,"মহা হিসাব নিরীক্ষক ও নিয়ন্ত্রক (পারিশ্রমিক ও বিশেষ অধিকার) আইন, ১৯৯৮",bn,8,4,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+856,"আনসার-ভিডিপি উন্নয়ন ব্যাংক আইন, ১৯৯৫",bn,32,17,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+857,"বাংলাদেশ বেসরকারী রপ্তানী প্রক্রিয়াকরণ অঞ্চল আইন, ১৯৯৬",bn,24,20,0.4117647058823529,0,False,False,False,False,True,
+858,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯৭",bn,3,1,0.2,0,False,False,False,False,True,
+859,"দেউলিয়া বিষয়ক আইন, ১৯৯৭",bn,215,155,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+860,"নির্দিষ্টকরণ আইন, ১৯৯৫",bn,3,1,0.21428571428571427,0,False,False,False,False,True,
+861,"বাংলাদেশ পরিবেশ সংরক্ষণ আইন, ১৯৯৫",bn,44,23,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+862,"নির্দিষ্টকরণ আইন, ১৯৯৭",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+863,"নির্দিষ্টকরণ আইন, ১৯৯৬",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+864,"বাংলাদেশ কমার্স এন্ড ইনভেষ্টমেন্ট লিমিটেড (পুনর্গঠন) আইন, ১৯৯৭",bn,29,22,0.13953488372093023,0,False,False,False,False,True,
+865,"বাংলাদেশ মেডিক্যাল বিশ্ববিদ্যালয় আইন, ১৯৯৮",bn,71,37,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+866,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯৫",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+867,"বাংলাদেশ লোক ও কারুশিল্প ফাউন্ডেশন আইন, ১৯৯৮",bn,18,8,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+868,"জাতীয় গ্রন্থকেন্দ্র আইন, ১৯৯৫",bn,19,7,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+869,"পানি সরবরাহ ও পয়ঃনিষ্কাশন কর্তৃপক্ষ আইন, ১৯৯৬",bn,82,51,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+870,"আইন কমিশন আইন, ১৯৯৬",bn,22,7,1.0,1,False,False,False,True,False,text_in_training_context
+871,"বিচার প্রশাসন প্রশিক্ষণ ইনস্টিটিউট আইন, ১৯৯৫",bn,21,9,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+872,"যমুনা বহুমুখী সেতু প্রকল্প (ভূমি অধিগ্রহণ) আইন, ১৯৯৫",bn,8,5,0.3333333333333333,0,False,False,False,False,True,
+873,"অর্থ আইন, ১৯৯৬",bn,33,21,1.0,6,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+874,"আনসার বাহিনী আইন, ১৯৯৫",bn,15,7,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+875,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৮৮",bn,3,1,0.34615384615384615,0,False,False,False,False,True,
+876,"অর্থ আইন, ১৯৮৮",bn,27,14,1.0,3,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+877,"বাংলাদেশ ঋণ সালিসি আইন, ১৯৮৯",bn,32,20,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+878,"ভূমি আপীল বোর্ড আইন, ১৯৮৯",bn,8,1,0.8095238095238095,1,False,False,False,True,False,text_in_training_context
+879,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৮৭",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+880,"খাগড়াছড়ি পার্বত্য জেলা পরিষদ আইন, ১৯৮৯",bn,94,53,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+881,"ভূমি সংস্কার বোর্ড আইন, ১৯৮৯",bn,7,2,0.8095238095238095,1,False,False,False,True,False,text_in_training_context
+882,"নির্দিষ্টকরণ আইন, ১৯৮৯",bn,3,1,0.27586206896551724,0,False,False,False,False,True,
+883,"বান্দরবান পার্বত্য জেলা পরিষদ আইন, ১৯৮৯",bn,93,53,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+884,"রাংগামাটি পার্বত্য জেলা পরিষদ আইন, ১৯৮৯",bn,95,54,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+885,"অস্থাবর সম্পত্তি হুকুমদখল আইন, ১৯৮৮",bn,11,5,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+886,"অর্থ আইন, ১৯৮৯",bn,36,21,1.0,5,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+887,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৮৮",bn,3,1,0.4666666666666667,0,False,False,False,False,True,
+888,"ত্রাণ ও পুনর্বাসন সারচার্জ আইন, ১৯৮৮",bn,4,2,0.045454545454545456,0,False,False,False,False,True,
+889,"নির্দিষ্টকরণ আইন, ১৯৮৮",bn,3,1,0.27586206896551724,0,False,False,False,False,True,
+890,"অর্থ আইন, ১৯৮৭",bn,19,8,1.0,5,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+891,"পার্বত্য জেলাসমূহ (আইন রহিত ও প্রয়োগ এবং বিশেষ বিধান) আইন, ১৯৮৯",bn,22,16,0.2894736842105263,0,False,False,False,False,True,
+892,"বাংলাদেশ শিল্পকলা একাডেমী আইন, ১৯৮৯",bn,26,14,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+893,"The Ordnance Factories Board (Repeal) Act, 1989",en,3,0,0.3953488372093023,0,False,False,False,False,True,
+894,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৮৯",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+895,"বাংলা ভাষা প্রচলন আইন, ১৯৮৭",bn,4,1,0.3333333333333333,0,False,False,False,False,True,
+896,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৮৭",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+897,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৮৯",bn,3,1,0.34615384615384615,0,False,False,False,False,True,
+898,"নির্দিষ্টকরণ এ্যাক্ট, ১৯৮৭",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+899,"শাহ্জালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ১৯৮৭",bn,86,42,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+900,"The Bangladesh Jute Corporation (Repeal) Act, 1993",en,5,0,0.06818181818181818,0,False,False,False,False,True,
+901,"নির্দিষ্টকরণ আইন, ১৯৯৩",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+902,"কোম্পানী আইন, ১৯৯৪",bn,764,545,1.0,44,True,False,False,True,False,title_in_training_context;text_in_training_context
+903,"নির্দিষ্টকরণ আইন, ১৯৯৪",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+904,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯৪",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+905,"সন্ত্রাসমূলক অপরাধ দমন (বিশেষ বিধান) আইন, ১৯৯৪",bn,5,4,0.037037037037037035,0,False,False,False,False,True,
+906,"অর্থ আইন, ১৯৯৪",bn,37,25,1.0,6,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+907,"জাতীয় সংসদ সচিবালয় আইন, ১৯৯৪",bn,23,13,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+908,"তফসিলভুক্ত দরগাহ্ (পরিচালনা ও ব্যবস্থাপনা) রহিতকরণ আইন, ১৯৯৪",bn,2,0,0.0,0,False,False,False,False,True,
+909,"প্রচলিত আইন ও আইনগত দলিল (অভিযোজন) আইন, ১৯৯৪",bn,4,1,0.06451612903225806,0,False,False,False,False,True,
+910,"The Ex-Government Servants (Employment with Foreign Governments) (Prohibition) Act, 1966",en,3,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+911,"The Cantonments Pure Food Act, 1966",en,45,18,1.0,24,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+912,"The Carriage by Air (International Convention) Act, 1966",en,5,1,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+913,"The Control of Employment Ordinance, 1965",en,13,2,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+914,"The Reservists (Reinstatement in Civil Employment) Ordinance, 1965",en,5,0,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+915,"The Carriage by Air (Supplementary Convention) Act, 1968",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+916,"The Conservator of Ports, Lands and Buildings (Recovery Of Possession) Act, 1967 (East Pakistan Act)",en,12,2,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+917,"The Pilotage Ordinance, 1969 (East Pakistan Ordinance)",en,4,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+918,"The Defence Services (Inquiry) (Special Provisions) Ordinance, 1969",en,4,0,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+919,"The Railway Servants Group Insurance Ordinance, 1969 (East Pakistan Ordinance)",en,11,5,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+920,"The National Service Ordinance, 1970",en,13,3,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+921,"The Antiquities Act, 1968",en,34,19,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+922,"The Securities and Exchange Ordinance, 1969",en,53,9,1.0,35,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+923,"The Railway Servants Benevolent Fund Ordinance, 1969 (East Pakistan Ordinance)",en,5,5,0.21739130434782608,0,False,False,False,False,True,
+924,"The Excise Duty on Minerals (Labour Welfare) Act, 1967",en,8,2,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+925,"The Government and Local Authority Lands and Buildings (Recovery of Possession) Ordinance, 1970 (East Pakistan Ordinance)",en,13,4,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+926,"The Finance Act, 1967 (East Pakistan Act)",en,4,0,1.0,4,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+927,"The Publication of Books (Regulation and Control) Ordinance, 1965 (East Pakistan Ordinance)",en,10,2,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+928,"The Import of Goods (Price Equalisation Surcharge) Act, 1967",en,8,2,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+929,"The Aircraft (Removal of Danger to Safety) Ordinance, 1965",en,10,3,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+930,"The Naval Academy (Award of Degrees) Ordinance, 1965",en,3,2,0.5166666666666667,1,False,False,False,True,False,text_in_training_context
+931,"The War Injuries Ordinance, 1941",en,12,3,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+932,"The Agricultural Produce Cess Act, 1940",en,18,5,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+933,"The Cutchi Memons Act, 1938",en,3,0,0.3548387096774194,0,False,False,False,False,True,
+934,"The Dissolution of Muslim Marriages Act, 1939",en,6,4,1.0,2,False,False,False,True,False,text_in_training_context
+935,"The Registration of Foreigners Act, 1939",en,9,0,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+936,"The Agricultural Produce (Grading and Marking) Act, 1937",en,6,0,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+937,"The Railways (Local Authorities' Taxation) Act, 1941",en,4,1,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+938,"The Money-Lenders Act, 1940 (Bengal Act)",en,52,24,1.0,24,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+939,"THE CHITTAGONG HILL-TRACTS LAWS REGULATION, 1942",en,2,0,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+940,"THE CHITTAGONG HILL-TRACTS LAWS REGULATION, 1939",en,2,0,0.2,0,False,False,False,False,True,
+941,"The Official Receiver's Act, 1938 (Bengal Act)",en,11,4,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+942,"The Arya Marriage Validation Act, 1937",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+943,"The Famine Insurance Fund Act, 1937 (Bengal Act)",en,5,1,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+944,"The Manoeuvres, Field Firing and Artillery Practice Act, 1938",en,15,3,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+945,"The Muslim Personal Law (Shariat) Application Act, 1937",en,4,2,0.5333333333333333,1,False,False,False,True,False,text_in_training_context
+946,"The Tanks Improvement Act, 1939 (Bengal Act)",en,49,31,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+947,"The Hindu Women's Rights to Property Act, 1937",en,5,1,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+948,"The Commercial Documents Evidence Act, 1939",en,4,3,0.25,0,False,False,False,False,True,
+949,"The Criminal Law Amendment Act, 1938",en,2,0,1.0,1,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+950,"The Jute Regulation Act, 1940 (Bengal Act)",en,34,13,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+951,"The Excess Profits Tax Act, 1940",en,51,14,1.0,30,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+952,"THE CHITTAGONG HILL-TRACTS LAWS (No. III) REGULATION, 1942",en,2,1,0.17647058823529413,0,False,False,False,False,True,
+953,"The Raw Jute Taxation Act, 1941 (Bengal Act)",en,21,11,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+954,"আদালত অবমাননা আইন, ২০১৩",bn,29,14,1.0,8,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+955,"ওয়াক্ফ (সম্পত্তি হস্তান্তর ও উন্নয়ন) বিশেষ বিধান আইন, ২০১৩",bn,32,16,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+956,"মানবদেহে অঙ্গ-প্রত্যঙ্গ সংযোজন আইন, ১৯৯৯",bn,22,8,0.59375,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+957,"পার্বত্য চট্টগ্রাম আঞ্চলিক পরিষদ আইন, ১৯৯৮",bn,65,41,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+958,"উপজেলা পরিষদ আইন, ১৯৯৮",bn,109,71,1.0,9,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+959,"জেলা পরিষদ আইন, ২০০০",bn,101,58,1.0,14,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+960,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯৮",bn,3,1,0.2,0,False,False,False,False,True,
+961,"ব্যাংক আমানত বীমা আইন, ২০০০",bn,12,5,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+962,"নির্দিষ্টকরণ আইন, ১৯৯৮",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+963,"নির্দিষ্টকরণ আইন, ২০০০",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+964,"নির্দিষ্টকরণ আইন, ১৯৯৯",bn,3,1,0.2222222222222222,0,False,False,False,False,True,
+965,"নারী ও শিশু নির্যাতন দমন আইন, ২০০০",bn,47,26,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+966,"পল্লী দারিদ্র বিমোচন ফাউন্ডেশন আইন, ১৯৯৯",bn,44,25,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+967,"আইন, ১৯৯৮",bn,62,28,1.0,17,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+968,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০০",bn,3,1,0.2,0,False,False,False,False,True,
+969,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯৯",bn,3,1,0.2,0,False,False,False,False,True,
+970,"অর্থ আইন, ২০০০",bn,136,73,1.0,32,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+971,"ডিপজিটরি আইন, ১৯৯৯",bn,28,15,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+972,"অর্থ আইন, ১৯৯৯",bn,60,37,1.0,11,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+973,"আইনগত সহায়তা প্রদান আইন, ২০০০",bn,41,23,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+974,"অর্থ আইন, ১৯৯৮",bn,33,21,1.0,3,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+975,"The Passport Act, 1920",en,5,1,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+976,"The Destruction of Records Act, 1917",en,2,0,0.21621621621621623,0,False,False,False,False,True,
+977,"The Companies (Foreign Interests) Act, 1918",en,4,2,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+978,"The Cotton Cloth Act, 1918",en,14,8,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+979,"The Local Authorities Pensions and Gratuities Act, 1919",en,3,0,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+980,"The Mines Act, 1923",en,62,15,1.0,38,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+981,"The Cantonments (House Accommodation) Act, 1923",en,27,14,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+982,"The Poisons Act, 1919",en,7,5,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+983,"The Agricultural and Sanitary Improvement Act, 1920",en,37,5,1.0,29,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+984,"The Charitable and Religious Trusts Act, 1920",en,13,0,1.0,12,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+985,"The Cotton Cess Act, 1923",en,11,2,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+986,"The Post Office Cash Certificates Act, 1917",en,3,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+987,"The Police (Incitement to Disaffection) Act, 1922",en,6,3,0.47058823529411764,0,False,False,False,False,True,
+988,"The Soldiers (Litigation) Act, 1925",en,11,2,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+989,"The Alluvial Lands Act, 1920",en,11,6,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+990,"The Hindu Disposition of Property Act, 1916",en,4,1,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+991,"The Official Secrets Act, 1923",en,19,6,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+992,"The Naval Armament Act, 1923",en,13,8,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+993,"The Aerial Ropeways Act, 1923",en,48,29,1.0,15,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+994,"The Maintenance Orders Enforcement Act, 1921",en,14,4,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+995,"The Local Authorities Loans Act, 1914",en,7,1,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+996,"The Cotton Transport Act, 1923",en,7,3,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+997,"The Usurious Loans Act, 1918",en,3,0,1.0,3,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+998,"The Amusements Tax Act, 1922",en,7,7,0.044444444444444446,0,False,False,False,False,True,
+999,"The Identification of Prisoners Act, 1920",en,9,1,1.0,7,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1000,"The Securities Act, 1920",en,22,9,1.0,10,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1001,"The Cinematograph Act, 1918",en,6,1,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1002,"The Provident Funds Act, 1925",en,7,0,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1003,"The Carriage of Goods by Sea Act, 1925",en,6,3,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1004,"নির্দিষ্টকরণ আইন, ২০১১",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1005,"ভবঘুরে ও নিরাশ্রয় ব্যক্তি (পুনর্বাসন) আইন, ২০১১",bn,40,19,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+1006,"বিজ্ঞান ও প্রযুক্তি উন্নয়ন ট্রাস্ট আইন, ২০১১",bn,21,9,1.0,4,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1007,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১১",bn,3,1,0.7619047619047619,1,False,False,False,True,False,text_in_training_context
+1008,"চলচ্চিত্র সংসদ (নিবন্ধন) আইন, ২০১১",bn,13,7,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1009,"জনস্বার্থ সংশ্লিষ্ট তথ্য প্রকাশ (সুরক্ষা প্রদান) আইন, ২০১১",bn,23,11,1.0,6,True,False,False,True,False,title_in_training_context;text_in_training_context
+1010,"কর-ন্যায়পাল (রহিতকরণ ) আইন, ২০১১",bn,2,0,0.10526315789473684,0,False,False,False,False,True,
+1011,"অর্থ আইন, ২০১১",bn,133,75,1.0,37,True,True,True,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context;amendment_or_finance_act
+1012,"পশু জবাই ও মাংসের মান নিয়ন্ত্রন আইন, ২০১১",bn,32,19,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+1013,"উদ্ভিদ সংগনিরোধ আইন, ২০১১",bn,50,29,1.0,11,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1014,"ঢাকা এলিভেটেড এক্সপ্রেসওয়ে প্রকল্প (ভূমি অধিগ্রহণ) আইন , ২০১১",bn,10,4,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1015,"জাতীয় ক্রীড়াসেবী কল্যাণ ফাউন্ডেশন আইন, ২০১১",bn,23,4,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+1016,"The Refugees Rehabilitation Finance Corporation (Repeal) Act, 1974",en,1,0,0.25,0,False,False,False,False,True,
+1017,"The Primary Schools (Taking Over) Act, 1974",en,6,0,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+1018,"The Members of the Bangladesh Public Service Commission (Terms and Conditions of Service) Act, 1974",en,13,3,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+1019,"The Press Council Act, 1974",en,27,5,1.0,17,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1020,"The Chittagong University Act, 1973",en,79,11,1.0,62,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1021,"The Members of Parliament (Remuneration and Allowances) Order, 1973 (President's Order)",en,24,14,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+1022,"The Special Powers Act, 1974",en,38,5,1.0,26,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1023,"The Bidi (Restriction of Manufacture) (Repeal) Act, 1974",en,1,0,0.2222222222222222,0,False,False,False,False,True,
+1024,"The Bangladesh Krishi Bank Order, 1973 (President's Order)",en,2,0,1.0,2,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1025,"The Transfer of Railways (Repeal) Act, 1974",en,1,0,0.37142857142857144,0,False,False,False,False,True,
+1026,"The Jahangirnagar University Act, 1973",en,60,5,1.0,49,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1027,"The Comptroller and Auditor-General (Additional Functions) Act, 1974",en,12,0,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+1028,"The Bangladesh Chartered Accountants Order, 1973 (President's Order)",en,1,0,1.0,1,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1029,"The Special Police Establishment (Repeal) Act, 1974",en,1,0,0.2857142857142857,0,False,False,False,False,True,
+1030,"বগুড়া পল্লী উন্নয়ন একাডেমী আইন, ১৯৯০",bn,25,11,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1031,"জাতীয় মহিলা সংস্থা আইন, ১৯৯১",bn,32,16,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1032,"নদী গবেষণা ইনষ্টিটিউট আইন, ১৯৯০",bn,21,10,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1033,"বেসরকারী শিক্ষা প্রতিষ্ঠান শিক্ষক ও কর্মচারী কল্যাণ ট্রাষ্ট আইন, ১৯৯০",bn,17,10,0.4158415841584158,0,False,False,False,False,True,
+1034,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯০",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+1035,"দানকর আইন, ১৯৯০",bn,21,13,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1036,"ঢাকা বিদ্যুৎ বিতরণ কর্তৃপক্ষ আইন, ১৯৯০",bn,37,17,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1037,"The Development of Industries (Control and Regulation) (Repeal) Act, 1990",en,2,0,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1038,"নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯১",bn,3,1,0.26666666666666666,0,False,False,False,False,True,
+1039,"নির্দিষ্টকরণ আইন, ১৯৯০",bn,3,1,0.27586206896551724,0,False,False,False,False,True,
+1040,"অর্থ আইন, ১৯৯১",bn,28,19,1.0,4,True,False,True,True,False,title_in_training_context;text_in_training_context;amendment_or_finance_act
+1041,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৯১",bn,3,1,0.34615384615384615,0,False,False,False,False,True,
+1042,"খুলনা বিশ্ববিদ্যালয় আইন, ১৯৯০",bn,84,42,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+1043,"বাংলাদেশ কমপিউটার কাউন্সিল আইন, ১৯৯০",bn,27,11,1.0,2,False,False,False,True,False,text_in_training_context
+1044,"নির্বাচন কর্মকর্তা (বিশেষ বিধান) আইন, ১৯৯১",bn,10,5,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1045,"অর্থ আইন, ১৯৯০",bn,60,43,1.0,5,False,False,True,True,False,text_in_training_context;amendment_or_finance_act
+1046,"নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৯০",bn,3,1,0.34615384615384615,0,False,False,False,False,True,
+1047,"প্রাথমিক শিক্ষা (বাধ্যতামূলক করণ) আইন, ১৯৯০",bn,11,4,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1048,"বাড়ী ভাড়া নিয়ন্ত্রণ আইন, ১৯৯১",bn,57,41,1.0,2,False,False,False,True,False,text_in_training_context
+1049,"ব্যাংক-কোম্পানী আইন, ১৯৯১",bn,288,204,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+1050,"The Finance (1971–1972) Order, 1972 (President's Order)",en,20,3,1.0,13,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1051,"The Bangladesh Legal Practitioner's and Bar Council Order, 1972 (President's Order)",en,1,0,0.13333333333333333,0,False,False,False,False,True,
+1052,The Constitution of the People’s Republic of Bangladesh,en,149,2,1.0,128,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1053,"Bangladesh Collaborators (Special Tribunals) Order, 1972",en,22,6,1.0,13,True,False,False,True,False,title_in_training_context;text_in_training_context
+1054,"নভোথিয়েটার আইন, ২০১০",bn,23,7,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+1055,"বীমা আইন, ২০১০",bn,284,198,1.0,25,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1056,"পারিবারিক সহিংসতা (প্রতিরোধ ও সুরক্ষা) আইন, ২০১০",bn,54,32,1.0,9,True,False,False,True,False,title_in_training_context;text_in_training_context
+1057,"জাতীয় পরিচয় নিবন্ধন আইন, ২০১০",bn,30,16,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1058,"রিয়েল এস্টেট উন্নয়ন ও ব্যবস্থাপনা আইন, ২০১০",bn,48,36,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+1059,"বাংলাদেশ হাই-টেক পার্ক কর্তৃপক্ষ আইন, ২০১০",bn,39,23,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1060,"বাংলাদেশ মেডিকেল ও ডেন্টাল কাউন্সিল আইন, ২০১০",bn,53,34,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1061,"ক্ষুদ্র নৃ-গোষ্ঠী সাংস্কৃতিক প্রতিষ্ঠান আইন, ২০১০",bn,29,15,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+1062,"মৎস্যখাদ্য ও পশুখাদ্য আইন, ২০১০",bn,31,16,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+1063,"পরিবেশ আদালত আইন, ২০১০",bn,42,30,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1064,"ন্যাশনাল ইনস্টিটিউট অব বায়োটেকনোলজি আইন, ২০১০",bn,24,6,1.0,11,True,False,False,True,False,title_in_training_context;text_in_training_context
+1065,"বাংলাদেশ পর্যটন বোর্ড আইন, ২০১০",bn,26,15,1.0,2,True,False,False,True,False,title_in_training_context;text_in_training_context
+1066,"প্রবাসী কল্যাণ ব্যাংক আইন, ২০১০",bn,39,19,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1067,"বাংলাদেশ অর্থনৈতিক অঞ্চল আইন, ২০১০",bn,51,37,1.0,8,True,False,False,True,False,title_in_training_context;text_in_training_context
+1068,"বাংলাদেশ পর্যটন সংরক্ষিত এলাকা ও বিশেষ পর্যটন অঞ্চল আইন, ২০১০",bn,10,3,1.0,5,True,False,False,True,False,title_in_training_context;text_in_training_context
+1069,"বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয় আইন, ২০১০",bn,89,43,1.0,15,True,False,False,True,False,title_in_training_context;text_in_training_context
+1070,"মৎস্য হ্যাচারি আইন, ২০১০",bn,32,15,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1071,"বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ আইন,২০১০",bn,43,23,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+1072,"নির্দিষ্টকরণ (সম্পূরক) আইন, ২০১০",bn,3,1,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1073,"বাংলাদেশ গ্যাস আইন, ২০১০",bn,41,29,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1074,"নির্দিষ্টকরণ আইন, ২০১০",bn,3,1,0.7804878048780488,1,False,False,False,True,False,text_in_training_context
+1075,"চার্টার্ড সেক্রেটারীজ আইন, ২০১০",bn,52,30,1.0,10,True,False,False,True,False,title_in_training_context;text_in_training_context
+1076,"বাংলাদেশ ন্যাশনাল সায়েন্টিফিক এন্ড টেকনিক্যাল ডকুমেন্টেশন সেন্টার (ব্যান্সডক) আইন, ২০১০",bn,23,9,1.0,4,True,False,False,True,False,title_in_training_context;text_in_training_context
+1077,"বেসরকারী বিশ্ববিদ্যালয় আইন, ২০১০",bn,71,50,1.0,6,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1078,"জাতীয় বিজ্ঞান ও প্রযুক্তি জাদুঘর আইন, ২০১০",bn,23,9,1.0,3,True,False,False,True,False,title_in_training_context;text_in_training_context
+1079,"জলবায়ু পরিবর্তন ট্রাস্ট আইন, ২০১০",bn,31,18,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context
+1080,"বালুমহাল ও মাটি ব্যবস্থাপনা আইন, ২০১০",bn,24,17,1.0,1,True,False,False,True,False,title_in_training_context;text_in_training_context
+1081,"বর্ডার গার্ড বাংলাদেশ আইন, ২০১০",bn,164,111,1.0,21,True,False,False,True,False,title_in_training_context;text_in_training_context
+1082,"আন্তজার্তিক মাতৃভাষা ইনস্টিটিউট আইন, ২০১০",bn,25,10,1.0,7,True,False,False,True,False,title_in_training_context;text_in_training_context
+1083,"পণ্যে পাটজাত মোড়কের বাধ্যতামূলক ব্যবহার আইন, ২০১০",bn,31,21,1.0,5,True,True,False,True,False,title_in_training_context;title_in_training_question_or_answer;text_in_training_context

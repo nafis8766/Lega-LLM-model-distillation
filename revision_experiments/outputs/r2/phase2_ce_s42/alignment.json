@@ -1,0 +1,9 @@
+{
+  "checked": 300,
+  "mean_match": 0.9913422829581733,
+  "median_match": 0.9915254237288136,
+  "share_fully_aligned": 0.0033333333333333335,
+  "share_match_ge_0.95": 1.0,
+  "median_len_diff_student_minus_teacher": -1,
+  "note": "Expected length difference is +1 (the student labels end with <end_of_turn> and a newline; the teacher stopped at <end_of_turn>)."
+}

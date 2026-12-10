@@ -19,6 +19,12 @@ The trained LoRA adapter weights and 4-bit quantized GGUF models are hosted on t
 
 ---
 
+## Revision experiments (2026)
+
+The folder [revision_experiments](revision_experiments/) holds the code and results of the experiments added in the journal revision: a held-out test set from Acts never used in training, a controlled comparison of training with and without the KL term, retrieval metrics against labelled passages, and a test of the quantised phone model file. See its README for how to check or rerun them.
+
+---
+
 ## 🚀 Key Features & Pipeline Overview
 
 ```mermaid

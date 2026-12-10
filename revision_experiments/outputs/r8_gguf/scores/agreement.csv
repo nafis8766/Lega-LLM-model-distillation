@@ -1,0 +1,3 @@
+﻿set,n,rougeL_gguf_vs_final,both_answer,both_decline,only_gguf_declines,only_final_declines,gguf_hit_768,pc_tok_s,pc_latency_s,prompt_tokens
+old50,50,0.5477389772965958,14,23,8,5,1,25.5872,10.4864,824.24
+heldout,119,0.6385279645277341,35,73,3,8,4,25.088487394957983,11.126806722689075,795.9411764705883

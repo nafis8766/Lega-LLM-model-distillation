@@ -1,0 +1,209 @@
+{
+  "results": [
+    {
+      "level": "PASS",
+      "check": "Python version",
+      "detail": "3.12.13"
+    },
+    {
+      "level": "PASS",
+      "check": "package torch",
+      "detail": "2.11.0+cu128"
+    },
+    {
+      "level": "PASS",
+      "check": "package transformers",
+      "detail": "5.25.1"
+    },
+    {
+      "level": "PASS",
+      "check": "package peft",
+      "detail": "0.22.0"
+    },
+    {
+      "level": "PASS",
+      "check": "package bitsandbytes",
+      "detail": "0.50.2"
+    },
+    {
+      "level": "PASS",
+      "check": "package accelerate",
+      "detail": "1.16.0"
+    },
+    {
+      "level": "PASS",
+      "check": "package safetensors",
+      "detail": "0.8.0"
+    },
+    {
+      "level": "PASS",
+      "check": "package sentence_transformers",
+      "detail": "6.3.0"
+    },
+    {
+      "level": "PASS",
+      "check": "package rank_bm25",
+      "detail": "installed"
+    },
+    {
+      "level": "PASS",
+      "check": "package pandas",
+      "detail": "3.1.2"
+    },
+    {
+      "level": "PASS",
+      "check": "package pyarrow",
+      "detail": "26.0.1"
+    },
+    {
+      "level": "PASS",
+      "check": "package numpy",
+      "detail": "2.5.5"
+    },
+    {
+      "level": "PASS",
+      "check": "package scipy",
+      "detail": "1.18.1"
+    },
+    {
+      "level": "PASS",
+      "check": "package rouge_score",
+      "detail": "installed"
+    },
+    {
+      "level": "PASS",
+      "check": "package bert_score",
+      "detail": "0.3.12"
+    },
+    {
+      "level": "PASS",
+      "check": "package nltk",
+      "detail": "3.10.4"
+    },
+    {
+      "level": "PASS",
+      "check": "package requests",
+      "detail": "2.34.2"
+    },
+    {
+      "level": "PASS",
+      "check": "package matplotlib (histograms only)",
+      "detail": "3.11.2"
+    },
+    {
+      "level": "PASS",
+      "check": "CUDA GPU",
+      "detail": "NVIDIA GeForce RTX 5080, 15.5 GB, torch CUDA 12.8"
+    },
+    {
+      "level": "PASS",
+      "check": "bfloat16 support",
+      "detail": ""
+    },
+    {
+      "level": "PASS",
+      "check": "GPU memory >= 16 GB (training)",
+      "detail": "15.5 GB"
+    },
+    {
+      "level": "PASS",
+      "check": "file data/datasets/distillation_data_seqkd_9b.jsonl",
+      "detail": "53,072,021 bytes"
+    },
+    {
+      "level": "PASS",
+      "check": "file data/datasets/distillation_logits_top50_9b.pt",
+      "detail": "1,972,006,707 bytes"
+    },
+    {
+      "level": "PASS",
+      "check": "file data/datasets/remaining_queries.txt",
+      "detail": "1,486,463 bytes"
+    },
+    {
+      "level": "PASS",
+      "check": "file data/embeddings/legal_embeddings.parquet",
+      "detail": "163,109,646 bytes"
+    },
+    {
+      "level": "PASS",
+      "check": "file data/models/gemma-2-2b-distilled-fulldata/adapter_model.safetensors",
+      "detail": "83,115,616 bytes"
+    },
+    {
+      "level": "PASS",
+      "check": "training samples",
+      "detail": "9429"
+    },
+    {
+      "level": "PASS",
+      "check": "passage index",
+      "detail": "36029 rows, embedding dim 1024 (expected 36,029 / 1024)"
+    },
+    {
+      "level": "PASS",
+      "check": "one title per act_index in the index",
+      "detail": ""
+    },
+    {
+      "level": "PASS",
+      "check": "Gemma-2 tokenizer download (HF access OK)",
+      "detail": ""
+    },
+    {
+      "level": "PASS",
+      "check": "response template <start_of_turn>model\\n = [106, 2516, 108]",
+      "detail": ""
+    },
+    {
+      "level": "PASS",
+      "check": "exactly one <bos> at the start",
+      "detail": "first ids [2, 106, 1645]"
+    },
+    {
+      "level": "PASS",
+      "check": "first training sample length",
+      "detail": "1185 tokens"
+    },
+    {
+      "level": "PASS",
+      "check": "paper's final adapter config",
+      "detail": "r=32, alpha=64"
+    },
+    {
+      "level": "PASS",
+      "check": "Ollama reachable",
+      "detail": "http://localhost:11434"
+    },
+    {
+      "level": "PASS",
+      "check": "Ollama model gemma2:9b",
+      "detail": "installed"
+    },
+    {
+      "level": "PASS",
+      "check": "Ollama model gemma3:27b",
+      "detail": "installed"
+    }
+  ],
+  "versions": {
+    "python": "3.12.13",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.25.1",
+    "peft": "0.22.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0",
+    "sentence_transformers": "6.3.0",
+    "rank_bm25": "installed",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "rouge_score": "installed",
+    "bert_score": "0.3.12",
+    "nltk": "3.10.4",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  }
+}

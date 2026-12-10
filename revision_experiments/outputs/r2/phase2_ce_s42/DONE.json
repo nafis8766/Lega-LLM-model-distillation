@@ -1,0 +1,17 @@
+{
+  "kind": "ce",
+  "seed": 42,
+  "steps": 1176,
+  "trainable_params": 41533440,
+  "last50_mean_loss": 0.11797,
+  "last50_mean_ce": 0.11797,
+  "last50_mean_kl_orig": 0.0066178,
+  "skipped_samples": 0,
+  "skipped_steps": 0,
+  "sec_per_step": 5.711465752124786,
+  "peak_gpu_gb_allocated": 9.796307563781738,
+  "peak_gpu_gb_reserved": 14.115234375,
+  "gpu_gb_total": 15.470458984375,
+  "finished": "2026-12-03 15:38:13",
+  "adapter": "outputs/r2/phase2_ce_s42/adapter"
+}
